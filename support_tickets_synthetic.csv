@@ -1,0 +1,1001 @@
+﻿ticket_id,created_at,resolved_at,issue_description,priority,channel,team,resolution_hours,sla_target_hours,sla_breached,reopened
+TKT-00001,2025-06-05 19:20:00,2025-06-06 05:16:50,Please explain an unexpected charge on my invoice,Normal,Web form,Billing Support,9.95,24,No,No
+TKT-00002,2025-09-23 02:43:00,2025-09-24 17:00:12,The mobile app crashes when I open it,Normal,Email,Technical Support,38.29,24,Yes,No
+TKT-00003,2025-11-30 03:17:00,2025-12-02 11:28:50,"Hello, my order has not arrived by the promised date",Normal,Web form,General Support,56.2,24,Yes,No
+TKT-00004,2025-04-25 21:12:00,2025-04-26 20:05:59,"Hi, i cannot reset my password",Normal,Email,Account Support,22.9,24,No,No
+TKT-00005,2025-06-02 14:51:00,2025-06-03 13:46:35,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,22.93,24,No,No
+TKT-00006,2025-12-05 00:06:00,2025-12-05 23:40:55,The website shows an error when I submit the form,Normal,Chat,Technical Support,23.58,24,No,No
+TKT-00007,2025-02-13 14:30:00,2025-02-13 23:54:00,My account is locked after several login attempts,Low,Chat,Account Support,9.4,48,No,No
+TKT-00008,2025-05-30 12:04:00,2025-05-31 02:02:19,The page keeps freezing during checkout,Normal,Chat,Technical Support,13.97,24,No,No
+TKT-00009,2025-04-01 13:20:00,2025-04-02 02:10:13,Please cancel my subscription,Low,Chat,Billing Support,12.84,48,No,No
+TKT-00010,2025-01-02 21:03:00,2025-01-06 03:11:27,Tracking says delivered but I did not receive it,Low,Web form,General Support,78.14,48,Yes,No
+TKT-00011,2025-08-20 22:56:00,2025-08-21 13:09:13,"Hi, the mobile app crashes when i open it",Normal,Email,Technical Support,14.22,24,No,No
+TKT-00012,2025-12-07 06:06:00,2025-12-08 05:12:48,The page keeps freezing during checkout,Normal,Email,Technical Support,23.11,24,No,Yes
+TKT-00013,2025-09-17 20:20:00,2025-09-19 02:03:38,My order has not arrived by the promised date,Normal,Phone,General Support,29.73,24,Yes,No
+TKT-00014,2025-04-24 23:21:00,2025-04-25 07:44:51,The mobile app crashes when I open it,High,Web form,Technical Support,8.4,12,No,No
+TKT-00015,2025-10-11 08:04:00,2025-10-12 00:56:52,I cannot upload a file,Normal,Email,Technical Support,16.88,24,No,No
+TKT-00016,2025-09-14 11:03:00,2025-09-14 19:12:33,The website shows an error when I submit the form,Urgent,Email,Technical Support,8.16,4,Yes,No
+TKT-00017,2025-11-05 22:58:00,2025-11-06 22:48:04,The verification code never arrives,Normal,Chat,Account Support,23.83,24,No,Yes
+TKT-00018,2025-02-14 21:03:00,2025-02-15 04:20:35,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,7.29,24,No,Yes
+TKT-00019,2025-05-01 11:04:00,2025-05-01 15:45:09,"Hi, where can i find the setup guide?",Normal,Chat,General Support,4.69,24,No,No
+TKT-00020,2025-11-09 04:25:00,2025-11-10 08:09:30,Please help: the verification code never arrives,Low,Phone,Account Support,27.74,48,No,No
+TKT-00021,2025-12-21 12:28:00,2025-12-21 22:33:05,Please cancel my subscription,High,Chat,Billing Support,10.08,12,No,No
+TKT-00022,2025-03-13 12:54:00,2025-03-14 06:54:53,The package arrived damaged,Normal,Phone,General Support,18.01,24,No,No
+TKT-00023,2025-09-28 07:15:00,2025-09-28 21:18:42,My refund has not arrived yet,Urgent,Chat,Billing Support,14.06,4,Yes,No
+TKT-00024,2025-09-15 14:45:00,2025-09-15 20:43:16,How can I change my notification settings?,Normal,Email,General Support,5.97,24,No,No
+TKT-00025,2025-10-03 16:30:00,2025-10-03 21:52:43,Please help: i need to update the payment method,Normal,Chat,Billing Support,5.38,24,No,No
+TKT-00026,2025-12-15 22:05:00,2025-12-16 18:48:49,The mobile app crashes when I open it,Low,Chat,Technical Support,20.73,48,No,Yes
+TKT-00027,2025-05-07 03:43:00,2025-05-07 20:12:22,Please explain an unexpected charge on my invoice,High,Email,Billing Support,16.49,12,Yes,Yes
+TKT-00028,2025-02-17 10:45:00,2025-02-17 16:19:29,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,5.57,24,No,No
+TKT-00029,2025-01-25 20:06:00,2025-01-26 07:37:27,please explain an unexpected charge on my invoice,Normal,Web form,Billing Support,11.52,24,No,No
+TKT-00030,2025-08-04 00:13:00,2025-08-04 02:49:14,My account is locked after several login attempts,Urgent,Chat,Account Support,2.6,4,No,No
+TKT-00031,2025-02-24 12:48:00,2025-02-24 17:46:08,How can I change my notification settings?,Normal,Email,General Support,4.97,24,No,No
+TKT-00032,2025-09-12 13:36:00,2025-09-12 22:25:00,The verification code never arrives,High,Email,Account Support,8.82,12,No,Yes
+TKT-00033,2025-04-19 15:43:00,2025-04-20 19:44:11,The website shows an error when I submit the form,Normal,Chat,Technical Support,28.02,24,Yes,No
+TKT-00034,2025-11-24 13:33:00,2025-11-26 04:20:32,I cannot upload a file,Normal,Phone,Technical Support,38.79,24,Yes,Yes
+TKT-00035,2025-06-17 01:42:00,2025-06-18 20:45:00,My order has not arrived by the promised date,Normal,Chat,General Support,43.05,24,Yes,Yes
+TKT-00036,2025-03-05 02:51:00,2025-03-07 21:17:13,My order has not arrived by the promised date,High,Web form,General Support,66.44,12,Yes,No
+TKT-00037,2025-01-09 11:26:00,2025-01-09 15:54:10,My account is locked after several login attempts,Normal,Web form,Account Support,4.47,24,No,No
+TKT-00038,2025-10-10 01:36:00,2025-10-11 12:13:54,My refund has not arrived yet,High,Email,Billing Support,34.63,12,Yes,No
+TKT-00039,2025-03-21 10:33:00,2025-03-21 20:57:36,"Hi, can you update the delivery address?",High,Chat,General Support,10.41,12,No,No
+TKT-00040,2025-05-09 19:34:00,2025-05-10 10:57:47,Can you update the delivery address?,Normal,Email,General Support,15.4,24,No,No
+TKT-00041,2025-01-27 19:18:00,2025-01-28 14:33:23,Please help: i cannot access my account after changing email,Normal,Email,Account Support,19.26,24,No,No
+TKT-00042,2025-02-22 05:47:00,2025-02-23 05:59:55,The page keeps freezing during checkout,High,Web form,Technical Support,24.22,12,Yes,No
+TKT-00043,2025-03-02 04:29:00,2025-03-02 20:31:31,"Hello, tracking says delivered but i did not receive it",Normal,Email,General Support,16.04,24,No,No
+TKT-00044,2025-01-24 05:55:00,2025-01-24 19:58:11,I was charged twice for my subscription,Normal,Email,Billing Support,14.05,24,No,No
+TKT-00045,2025-09-28 09:04:00,2025-09-28 19:05:14,The page keeps freezing during checkout,Normal,Chat,Technical Support,10.02,24,No,Yes
+TKT-00046,2025-06-08 23:09:00,2025-06-10 02:42:15,I was charged twice for my subscription,Normal,Phone,Billing Support,27.55,24,Yes,No
+TKT-00047,2025-04-20 18:56:00,2025-04-22 11:51:06,The package arrived damaged,Normal,Web form,General Support,40.92,24,Yes,No
+TKT-00048,2025-04-06 00:24:00,2025-04-06 11:33:47,"Hello, i was charged twice for my subscription",High,Email,Billing Support,11.16,12,No,No
+TKT-00049,2025-01-18 00:03:00,2025-01-18 13:09:17,"Hello, please cancel my subscription",Normal,Email,Billing Support,13.1,24,No,No
+TKT-00050,2025-11-12 07:44:00,2025-11-13 03:27:02,"Hi, the verification code never arrives",Normal,Web form,Account Support,19.72,24,No,No
+TKT-00051,2025-01-12 14:27:00,2025-01-14 04:57:03,The package arrived damaged,High,Web form,General Support,38.5,12,Yes,No
+TKT-00052,2025-02-21 18:44:00,2025-02-22 07:39:19,I need to update the payment method,High,Chat,Billing Support,12.92,12,Yes,No
+TKT-00053,2025-03-23 06:01:00,2025-03-23 09:40:30,"Hi, i cannot access my account after changing email",Normal,Phone,Account Support,3.66,24,No,No
+TKT-00054,2025-03-22 23:57:00,2025-03-25 07:28:21,Tracking says delivered but I did not receive it,Low,Chat,General Support,55.52,48,Yes,No
+TKT-00055,2025-12-15 06:24:00,2025-12-20 20:25:29,The website shows an error when I submit the form,Low,Chat,Technical Support,134.02,48,Yes,No
+TKT-00056,2025-11-17 09:21:00,2025-11-17 19:49:51,The verification code never arrives,High,Chat,Account Support,10.48,12,No,No
+TKT-00057,2025-03-19 23:34:00,2025-03-20 06:45:16,"Hello, my account is locked after several login attempts",High,Email,Account Support,7.19,12,No,Yes
+TKT-00058,2025-11-03 01:13:00,2025-11-03 08:53:57,My refund has not arrived yet,High,Email,Billing Support,7.68,12,No,No
+TKT-00059,2025-08-10 16:51:00,2025-08-11 02:34:27,Tracking says delivered but I did not receive it,Normal,Email,General Support,9.72,24,No,No
+TKT-00060,2025-04-27 00:36:00,2025-04-28 19:23:55,I was charged twice for my subscription,Low,Phone,Billing Support,42.8,48,No,No
+TKT-00061,2025-07-28 17:19:00,2025-07-29 02:24:35,I need to update the payment method,Normal,Chat,Billing Support,9.09,24,No,No
+TKT-00062,2025-11-12 11:39:00,2025-11-13 05:05:36,Tracking says delivered but I did not receive it,High,Web form,General Support,17.44,12,Yes,No
+TKT-00063,2025-11-28 15:50:00,2025-11-29 19:07:07,Please explain an unexpected charge on my invoice,Low,Chat,Billing Support,27.29,48,No,No
+TKT-00064,2025-10-30 22:39:00,2025-10-31 11:41:15,How can I change my notification settings?,Normal,Chat,General Support,13.04,24,No,No
+TKT-00065,2025-10-10 13:39:00,2025-10-11 05:44:16,I was charged twice for my subscription,Normal,Phone,Billing Support,16.09,24,No,No
+TKT-00066,2025-01-10 13:54:00,2025-01-11 09:03:51,Does this plan include team access?,Normal,Web form,General Support,19.16,24,No,No
+TKT-00067,2025-10-06 04:59:00,2025-10-07 09:09:14,I cannot upload a file,Normal,Chat,Technical Support,28.17,24,Yes,No
+TKT-00068,2025-11-10 05:36:00,2025-11-10 11:40:15,My refund has not arrived yet,High,Email,Billing Support,6.07,12,No,No
+TKT-00069,2025-07-23 06:13:00,2025-07-23 17:20:58,I was billed after cancelling,Normal,Email,Billing Support,11.13,24,No,No
+TKT-00070,2025-03-08 12:27:00,2025-03-09 13:29:45,The mobile app crashes when I open it,Normal,Email,Technical Support,25.05,24,Yes,No
+TKT-00071,2025-07-19 14:33:00,2025-07-20 03:00:19,I was charged twice for my subscription,High,Email,Billing Support,12.46,12,Yes,No
+TKT-00072,2025-06-07 04:24:00,2025-06-07 21:31:37,Is this feature available on mobile?,High,Web form,General Support,17.13,12,Yes,No
+TKT-00073,2025-12-01 20:59:00,2025-12-03 08:04:33,Tracking says delivered but I did not receive it,Normal,Email,General Support,35.09,24,Yes,No
+TKT-00074,2025-10-10 21:12:00,2025-10-11 22:34:51,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,25.38,24,Yes,No
+TKT-00075,2025-04-11 16:31:00,2025-04-11 23:24:31,Can you update the delivery address?,High,Email,General Support,6.89,12,No,No
+TKT-00076,2025-12-15 10:59:00,2025-12-16 20:17:03,I cannot upload a file,Normal,Email,Technical Support,33.3,24,Yes,No
+TKT-00077,2025-06-24 22:20:00,2025-06-25 19:32:25,The mobile app crashes when I open it,High,Phone,Technical Support,21.21,12,Yes,No
+TKT-00078,2025-07-07 10:44:00,2025-07-09 02:26:55,Please help: the website shows an error when i submit the form,Normal,Phone,Technical Support,39.72,24,Yes,Yes
+TKT-00079,2025-08-12 09:09:00,2025-08-13 08:02:42,I need to update the payment method,High,Chat,Billing Support,22.9,12,Yes,No
+TKT-00080,2025-10-29 00:52:00,2025-10-29 22:23:43,My refund has not arrived yet,Normal,Chat,Billing Support,21.53,24,No,No
+TKT-00081,2025-07-19 06:26:00,2025-07-19 20:57:42,Please cancel my subscription,High,Phone,Billing Support,14.53,12,Yes,No
+TKT-00082,2025-07-24 04:40:00,2025-07-25 02:47:48,My account is locked after several login attempts,Normal,Email,Account Support,22.13,24,No,No
+TKT-00083,2025-03-18 09:41:00,2025-03-20 16:45:45,My order has not arrived by the promised date,High,Web form,General Support,55.08,12,Yes,No
+TKT-00084,2025-08-18 18:31:00,2025-08-20 18:28:58,I cannot upload a file,Normal,Email,Technical Support,47.97,24,Yes,Yes
+TKT-00085,2025-10-22 09:12:00,2025-10-24 07:26:20,My account is locked after several login attempts,Normal,Email,Account Support,46.24,24,Yes,Yes
+TKT-00086,2025-10-01 07:30:00,2025-10-01 18:29:04,I need to update the payment method,High,Phone,Billing Support,10.98,12,No,No
+TKT-00087,2025-12-15 09:26:00,2025-12-16 19:35:35,I want to stop the renewal,Low,Email,Billing Support,34.16,48,No,No
+TKT-00088,2025-08-30 01:45:00,2025-09-02 01:40:21,Does this plan include team access?,Low,Web form,General Support,71.92,48,Yes,Yes
+TKT-00089,2025-10-11 09:35:00,2025-10-11 19:49:59,"Hello, my refund has not arrived yet",Normal,Chat,Billing Support,10.25,24,No,No
+TKT-00090,2025-06-10 19:22:00,2025-06-11 02:29:35,My account is locked after several login attempts,Normal,Email,Account Support,7.13,24,No,No
+TKT-00091,2025-01-13 23:18:00,2025-01-15 00:11:04,The mobile app crashes when I open it,Low,Email,Technical Support,24.88,48,No,No
+TKT-00092,2025-02-27 03:02:00,2025-02-27 13:04:36,The page keeps freezing during checkout,Urgent,Chat,Technical Support,10.04,4,Yes,Yes
+TKT-00093,2025-07-21 06:07:00,2025-07-22 07:41:59,Please help: i cannot reset my password,Normal,Chat,Account Support,25.58,24,Yes,Yes
+TKT-00094,2025-03-12 19:22:00,2025-03-12 22:56:37,I cannot reset my password,Low,Chat,Account Support,3.58,48,No,No
+TKT-00095,2025-10-09 03:21:00,2025-10-13 09:29:40,The mobile app crashes when I open it,Normal,Chat,Technical Support,102.14,24,Yes,Yes
+TKT-00096,2025-07-13 00:37:00,2025-07-14 01:57:13,I cannot reset my password,Normal,Email,Account Support,25.34,24,Yes,No
+TKT-00097,2025-11-15 20:43:00,2025-11-15 22:17:44,I need to update the payment method,Normal,Email,Billing Support,1.58,24,No,No
+TKT-00098,2025-12-05 04:45:00,2025-12-06 01:25:56,I was charged twice for my subscription,High,Email,Billing Support,20.68,12,Yes,No
+TKT-00099,2025-10-12 14:16:00,2025-10-13 03:07:09,please cancel my subscription,Low,Web form,Billing Support,12.85,48,No,No
+TKT-00100,2025-10-27 05:36:00,2025-10-28 02:35:41,Can you update the delivery address?,Normal,Email,General Support,20.99,24,No,No
+TKT-00101,2025-01-07 08:45:00,2025-01-07 15:09:00,The page keeps freezing during checkout,Urgent,Chat,Technical Support,6.4,4,Yes,No
+TKT-00102,2025-03-12 14:41:00,2025-03-13 11:51:56,The website shows an error when I submit the form,High,Chat,Technical Support,21.18,12,Yes,Yes
+TKT-00103,2025-01-14 20:43:00,2025-01-17 02:24:12,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,53.69,24,Yes,No
+TKT-00104,2025-10-15 13:35:00,2025-10-16 08:42:45,Please cancel my subscription,High,Chat,Billing Support,19.13,12,Yes,No
+TKT-00105,2025-05-23 00:03:00,2025-05-23 07:59:25,Tracking says delivered but I did not receive it,High,Email,General Support,7.94,12,No,Yes
+TKT-00106,2025-04-24 00:56:00,2025-04-24 21:58:26,"Hello, where can i find the setup guide?",Urgent,Web form,General Support,21.04,4,Yes,No
+TKT-00107,2025-10-30 11:03:00,2025-11-02 16:36:24,The mobile app crashes when I open it,High,Chat,Technical Support,77.56,12,Yes,No
+TKT-00108,2025-04-15 03:14:00,2025-04-16 04:03:17,I cannot access my account after changing email,Normal,Web form,Account Support,24.82,24,Yes,No
+TKT-00109,2025-12-07 06:14:00,2025-12-07 18:27:24,Please explain an unexpected charge on my invoice,Normal,Web form,Billing Support,12.22,24,No,No
+TKT-00110,2025-11-01 12:54:00,2025-11-01 23:19:20,I need to update the payment method,Normal,Web form,Billing Support,10.42,24,No,No
+TKT-00111,2025-10-04 17:40:00,2025-10-08 15:09:35,"Hello, my order has not arrived by the promised date",Low,Email,General Support,93.49,48,Yes,No
+TKT-00112,2025-04-26 13:26:00,2025-04-26 21:13:35,the page keeps freezing during checkout,High,Web form,Technical Support,7.79,12,No,No
+TKT-00113,2025-05-14 13:56:00,2025-05-15 11:38:08,The website shows an error when I submit the form,High,Chat,Technical Support,21.7,12,Yes,No
+TKT-00114,2025-01-09 16:20:00,2025-01-10 10:44:45,My account is locked after several login attempts,Normal,Web form,Account Support,18.41,24,No,No
+TKT-00115,2025-01-02 15:10:00,2025-01-03 14:09:03,i was charged twice for my subscription,Low,Phone,Billing Support,22.98,48,No,Yes
+TKT-00116,2025-02-17 12:44:00,2025-02-18 08:43:14,Can you update the delivery address?,Normal,Web form,General Support,19.99,24,No,No
+TKT-00117,2025-05-15 06:29:00,2025-05-15 21:52:39,I cannot access my account after changing email,Normal,Chat,Account Support,15.39,24,No,No
+TKT-00118,2025-11-24 16:26:00,2025-11-25 14:03:44,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,21.63,24,No,No
+TKT-00119,2025-09-03 15:09:00,2025-09-04 04:37:22,The package arrived damaged,Normal,Email,General Support,13.47,24,No,No
+TKT-00120,2025-01-20 01:07:00,2025-01-20 13:01:55,"Hi, the verification code never arrives",Normal,Phone,Account Support,11.92,24,No,No
+TKT-00121,2025-05-18 07:04:00,2025-05-18 16:40:22,Does this plan include team access?,Normal,Email,General Support,9.61,24,No,No
+TKT-00122,2025-10-25 12:20:00,2025-10-25 16:24:03,Is this feature available on mobile?,Normal,Email,General Support,4.07,24,No,No
+TKT-00123,2025-11-06 21:18:00,2025-11-07 02:18:47,How do I close my account?,Normal,Chat,Billing Support,5.01,24,No,No
+TKT-00124,2025-10-28 15:35:00,2025-10-29 08:19:24,The website shows an error when I submit the form,Normal,Chat,Technical Support,16.74,24,No,No
+TKT-00125,2025-11-02 22:04:00,2025-11-03 06:27:41,I want to stop the renewal,Normal,Chat,Billing Support,8.39,24,No,No
+TKT-00126,2025-09-15 17:31:00,2025-09-16 16:26:40,The mobile app crashes when I open it,Normal,Chat,Technical Support,22.93,24,No,No
+TKT-00127,2025-03-31 09:53:00,2025-04-01 06:12:47,The verification code never arrives,Normal,Email,Account Support,20.33,24,No,No
+TKT-00128,2025-01-28 21:39:00,2025-01-30 21:04:07,Please help: i was charged twice for my subscription,Normal,Email,Billing Support,47.42,24,Yes,No
+TKT-00129,2025-11-16 08:30:00,2025-11-16 14:31:04,i cannot reset my password,High,Email,Account Support,6.02,12,No,No
+TKT-00130,2025-01-17 00:47:00,2025-01-17 14:14:48,I was charged twice for my subscription,Normal,Web form,Billing Support,13.46,24,No,No
+TKT-00131,2025-08-09 10:44:00,2025-08-10 11:01:53,My account is locked after several login attempts,Normal,Web form,Account Support,24.3,24,Yes,No
+TKT-00132,2025-09-27 12:15:00,2025-09-28 22:41:16,"Hello, i was billed after cancelling",Normal,Email,Billing Support,34.44,24,Yes,No
+TKT-00133,2025-04-23 18:53:00,2025-04-24 03:22:46,The verification code never arrives,High,Email,Account Support,8.5,12,No,No
+TKT-00134,2025-06-11 21:42:00,2025-06-12 12:20:37,My account is locked after several login attempts,Normal,Email,Account Support,14.64,24,No,No
+TKT-00135,2025-01-06 09:45:00,2025-01-06 13:07:10,my account is locked after several login attempts,High,Chat,Account Support,3.37,12,No,No
+TKT-00136,2025-04-13 12:34:00,2025-04-14 17:55:40,I cannot access my account after changing email,High,Chat,Account Support,29.36,12,Yes,No
+TKT-00137,2025-12-12 12:46:00,2025-12-13 01:26:16,"Hello, i cannot upload a file",High,Web form,Technical Support,12.67,12,Yes,No
+TKT-00138,2025-11-15 02:08:00,2025-11-15 15:34:31,I need to update the payment method,Normal,Email,Billing Support,13.44,24,No,No
+TKT-00139,2025-01-03 19:27:00,2025-01-04 03:34:51,The mobile app crashes when I open it,High,Chat,Technical Support,8.13,12,No,Yes
+TKT-00140,2025-08-05 10:34:00,2025-08-06 03:01:56,I need to update the payment method,Low,Web form,Billing Support,16.47,48,No,No
+TKT-00141,2025-03-31 01:31:00,2025-04-02 04:55:28,Tracking says delivered but I did not receive it,Normal,Phone,General Support,51.41,24,Yes,No
+TKT-00142,2025-08-27 10:50:00,2025-08-28 09:05:56,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,22.27,24,No,No
+TKT-00143,2025-02-27 22:42:00,2025-02-28 01:34:27,Does this plan include team access?,Normal,Phone,General Support,2.87,24,No,No
+TKT-00144,2025-10-04 16:58:00,2025-10-05 00:25:05,My refund has not arrived yet,High,Phone,Billing Support,7.45,12,No,No
+TKT-00145,2025-07-11 00:37:00,2025-07-11 12:14:09,I want to stop the renewal,Normal,Chat,Billing Support,11.62,24,No,No
+TKT-00146,2025-08-25 21:26:00,2025-08-26 11:36:15,I cannot reset my password,Low,Chat,Account Support,14.17,48,No,No
+TKT-00147,2025-07-24 00:54:00,2025-07-24 06:22:03,My account is locked after several login attempts,High,Web form,Account Support,5.47,12,No,No
+TKT-00148,2025-11-05 02:02:00,2025-11-06 05:25:35,The page keeps freezing during checkout,Low,Chat,Technical Support,27.39,48,No,No
+TKT-00149,2025-08-19 23:12:00,2025-08-20 16:01:44,Tracking says delivered but I did not receive it,High,Chat,General Support,16.83,12,Yes,No
+TKT-00150,2025-08-12 05:04:00,2025-08-15 02:03:43,Tracking says delivered but I did not receive it,Normal,Email,General Support,69.0,24,Yes,No
+TKT-00151,2025-10-28 04:55:00,2025-10-28 16:23:18,"Hello, please explain an unexpected charge on my invoice",High,Email,Billing Support,11.47,12,No,No
+TKT-00152,2025-12-20 11:07:00,2025-12-21 13:29:24,I cannot upload a file,Normal,Email,Technical Support,26.37,24,Yes,No
+TKT-00153,2025-01-02 09:46:00,2025-01-04 02:10:32,Please help: tracking says delivered but i did not receive it,Normal,Web form,General Support,40.41,24,Yes,Yes
+TKT-00154,2025-05-10 01:22:00,2025-05-12 09:24:34,The page keeps freezing during checkout,Low,Phone,Technical Support,56.04,48,Yes,No
+TKT-00155,2025-02-17 12:47:00,2025-02-17 19:05:24,where can i find the setup guide?,High,Web form,General Support,6.31,12,No,No
+TKT-00156,2025-11-06 05:09:00,2025-11-06 19:43:50,I cannot reset my password,Normal,Chat,Account Support,14.58,24,No,No
+TKT-00157,2025-08-02 23:33:00,2025-08-07 02:46:28,I need to update the payment method,Normal,Web form,Billing Support,99.22,24,Yes,No
+TKT-00158,2025-04-14 05:40:00,2025-04-14 23:05:31,My account is locked after several login attempts,Low,Web form,Account Support,17.43,48,No,No
+TKT-00159,2025-09-30 10:19:00,2025-09-30 17:46:06,I cannot reset my password,High,Email,Account Support,7.45,12,No,No
+TKT-00160,2025-01-01 01:23:00,2025-01-02 21:10:07,Can you update the delivery address?,Low,Email,General Support,43.79,48,No,No
+TKT-00161,2025-05-13 22:33:00,2025-05-15 15:04:04,The package arrived damaged,Normal,Email,General Support,40.52,24,Yes,No
+TKT-00162,2025-02-08 07:21:00,2025-02-09 07:02:59,Can you update the delivery address?,Normal,Email,General Support,23.7,24,No,No
+TKT-00163,2025-08-01 03:46:00,2025-08-01 11:11:15,My refund has not arrived yet,Normal,Web form,Billing Support,7.42,24,No,No
+TKT-00164,2025-04-02 12:00:00,2025-04-03 07:28:28,I need to update the payment method,Low,Chat,Billing Support,19.47,48,No,No
+TKT-00165,2025-09-01 05:14:00,2025-09-01 06:45:03,where can i find the setup guide?,Urgent,Email,General Support,1.52,4,No,No
+TKT-00166,2025-08-17 00:03:00,2025-08-18 13:47:30,i want to stop the renewal,Normal,Email,Billing Support,37.74,24,Yes,No
+TKT-00167,2025-12-14 09:33:00,2025-12-14 18:32:51,Is this feature available on mobile?,High,Chat,General Support,9.0,12,No,No
+TKT-00168,2025-09-24 21:19:00,2025-09-25 06:00:54,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,8.7,24,No,No
+TKT-00169,2025-08-04 22:21:00,2025-08-05 14:26:45,"Hello, the verification code never arrives",Normal,Email,Account Support,16.1,24,No,No
+TKT-00170,2025-09-09 23:27:00,2025-09-11 05:23:23,I cannot access my account after changing email,High,Email,Account Support,29.94,12,Yes,No
+TKT-00171,2025-09-09 17:07:00,2025-09-10 00:58:39,Is this feature available on mobile?,High,Email,General Support,7.86,12,No,No
+TKT-00172,2025-12-11 13:00:00,2025-12-12 03:59:53,"Hi, i was charged twice for my subscription",Low,Email,Billing Support,15.0,48,No,No
+TKT-00173,2025-10-16 06:33:00,2025-10-17 09:56:13,i cannot reset my password,Normal,Web form,Account Support,27.39,24,Yes,No
+TKT-00174,2025-12-30 22:35:00,2025-12-31 09:28:30,"Hi, i need to update the payment method",Low,Chat,Billing Support,10.89,48,No,No
+TKT-00175,2025-11-07 08:36:00,2025-11-08 02:44:36,My order has not arrived by the promised date,Urgent,Phone,General Support,18.14,4,Yes,Yes
+TKT-00176,2025-07-06 05:06:00,2025-07-06 12:18:41,I need to update the payment method,High,Chat,Billing Support,7.21,12,No,No
+TKT-00177,2025-11-25 12:49:00,2025-11-26 08:19:18,Does this plan include team access?,Normal,Phone,General Support,19.51,24,No,No
+TKT-00178,2025-09-24 10:57:00,2025-09-25 05:16:39,"Hello, please explain an unexpected charge on my invoice",Low,Chat,Billing Support,18.33,48,No,Yes
+TKT-00179,2025-08-29 08:50:00,2025-08-30 15:36:34,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,30.78,24,Yes,No
+TKT-00180,2025-08-18 06:08:00,2025-08-19 10:10:30,I cannot upload a file,Normal,Email,Technical Support,28.04,24,Yes,No
+TKT-00181,2025-05-19 06:21:00,2025-05-22 01:36:26,Please help: the website shows an error when i submit the form,Normal,Web form,Technical Support,67.26,24,Yes,No
+TKT-00182,2025-06-03 06:32:00,2025-06-03 10:34:41,"Hi, i was charged twice for my subscription",Urgent,Web form,Billing Support,4.04,4,Yes,No
+TKT-00183,2025-03-15 10:24:00,2025-03-16 18:29:17,"Hello, my refund has not arrived yet",Normal,Web form,Billing Support,32.09,24,Yes,No
+TKT-00184,2025-10-05 04:22:00,2025-10-07 16:56:25,The mobile app crashes when I open it,Normal,Chat,Technical Support,60.57,24,Yes,No
+TKT-00185,2025-08-08 19:19:00,2025-08-09 06:44:50,"Hi, please cancel my subscription",Normal,Web form,Billing Support,11.43,24,No,No
+TKT-00186,2025-01-05 02:26:00,2025-01-05 15:33:18,Please help: i was charged twice for my subscription,Normal,Chat,Billing Support,13.12,24,No,No
+TKT-00187,2025-10-19 16:24:00,2025-10-21 11:28:48,I cannot upload a file,Normal,Email,Technical Support,43.08,24,Yes,No
+TKT-00188,2025-09-24 12:45:00,2025-09-28 04:46:44,How can I change my notification settings?,Normal,Chat,General Support,88.03,24,Yes,No
+TKT-00189,2025-10-07 09:11:00,2025-10-07 14:56:04,"Hello, i was charged twice for my subscription",Normal,Phone,Billing Support,5.75,24,No,No
+TKT-00190,2025-05-18 03:08:00,2025-05-19 07:30:05,Please help: please explain an unexpected charge on my invoice,Low,Email,Billing Support,28.37,48,No,No
+TKT-00191,2025-12-25 00:00:00,2025-12-25 03:06:54,My account is locked after several login attempts,High,Email,Account Support,3.12,12,No,No
+TKT-00192,2025-07-02 13:22:00,2025-07-03 07:56:11,Please explain an unexpected charge on my invoice,Low,Web form,Billing Support,18.57,48,No,No
+TKT-00193,2025-02-17 22:57:00,2025-02-19 02:27:28,The mobile app crashes when I open it,High,Chat,Technical Support,27.51,12,Yes,No
+TKT-00194,2025-10-02 14:37:00,2025-10-02 18:14:39,How do I close my account?,High,Email,Billing Support,3.63,12,No,No
+TKT-00195,2025-08-13 06:28:00,2025-08-13 20:10:48,"Hello, i was charged twice for my subscription",Normal,Email,Billing Support,13.71,24,No,No
+TKT-00196,2025-08-30 11:22:00,2025-08-31 03:05:50,I need to update the payment method,Low,Web form,Billing Support,15.73,48,No,No
+TKT-00197,2025-09-25 18:33:00,2025-09-26 03:13:07,I was charged twice for my subscription,Normal,Phone,Billing Support,8.67,24,No,No
+TKT-00198,2025-11-24 20:30:00,2025-11-26 08:32:38,I was charged twice for my subscription,Normal,Web form,Billing Support,36.04,24,Yes,No
+TKT-00199,2025-04-09 12:03:00,2025-04-10 09:26:39,I cannot reset my password,High,Chat,Account Support,21.39,12,Yes,No
+TKT-00200,2025-11-18 00:52:00,2025-11-18 14:20:01,"Hello, my refund has not arrived yet",High,Phone,Billing Support,13.47,12,Yes,No
+TKT-00201,2025-02-27 13:33:00,2025-03-02 07:15:33,The package arrived damaged,Normal,Phone,General Support,65.71,24,Yes,No
+TKT-00202,2025-06-19 10:39:00,2025-06-19 16:12:39,"Hi, my account is locked after several login attempts",High,Chat,Account Support,5.56,12,No,No
+TKT-00203,2025-06-12 00:17:00,2025-06-12 17:37:13,I cannot access my account after changing email,Low,Chat,Account Support,17.34,48,No,No
+TKT-00204,2025-12-04 11:37:00,2025-12-05 23:51:01,I need to update the payment method,High,Chat,Billing Support,36.23,12,Yes,No
+TKT-00205,2025-11-12 16:00:00,2025-11-12 22:34:20,"Hi, i was billed after cancelling",Normal,Phone,Billing Support,6.57,24,No,No
+TKT-00206,2025-06-05 09:49:00,2025-06-05 18:51:42,I was charged twice for my subscription,High,Phone,Billing Support,9.05,12,No,No
+TKT-00207,2025-11-25 11:20:00,2025-11-26 13:38:59,Does this plan include team access?,High,Phone,General Support,26.32,12,Yes,No
+TKT-00208,2025-04-11 22:16:00,2025-04-14 12:01:46,The website shows an error when I submit the form,High,Email,Technical Support,61.76,12,Yes,No
+TKT-00209,2025-03-28 08:09:00,2025-03-29 12:43:36,I was charged twice for my subscription,Normal,Chat,Billing Support,28.58,24,Yes,No
+TKT-00210,2025-01-21 06:37:00,2025-01-22 17:43:51,The website shows an error when I submit the form,Normal,Phone,Technical Support,35.11,24,Yes,Yes
+TKT-00211,2025-05-03 00:40:00,2025-05-03 13:18:12,My refund has not arrived yet,High,Chat,Billing Support,12.64,12,Yes,No
+TKT-00212,2025-12-20 06:33:00,2025-12-20 22:33:41,"Hello, is this feature available on mobile?",Normal,Chat,General Support,16.01,24,No,Yes
+TKT-00213,2025-11-13 07:20:00,2025-11-13 21:03:28,Does this plan include team access?,High,Email,General Support,13.72,12,Yes,No
+TKT-00214,2025-11-25 07:40:00,2025-11-25 11:10:21,how can i change my notification settings?,Low,Web form,General Support,3.51,48,No,No
+TKT-00215,2025-03-05 01:13:00,2025-03-05 04:20:48,How do I close my account?,Normal,Chat,Billing Support,3.13,24,No,No
+TKT-00216,2025-04-28 12:59:00,2025-04-28 23:05:35,"Hello, how do i close my account?",Normal,Phone,Billing Support,10.11,24,No,No
+TKT-00217,2025-09-14 12:23:00,2025-09-15 01:56:07,I was charged twice for my subscription,Urgent,Email,Billing Support,13.55,4,Yes,Yes
+TKT-00218,2025-05-17 22:57:00,2025-05-18 15:14:53,"Hello, i cannot reset my password",Normal,Web form,Account Support,16.3,24,No,No
+TKT-00219,2025-12-16 21:18:00,2025-12-17 05:54:39,I was charged twice for my subscription,Normal,Email,Billing Support,8.61,24,No,No
+TKT-00220,2025-07-26 07:02:00,2025-07-26 17:46:35,"Hi, is this feature available on mobile?",Normal,Chat,General Support,10.74,24,No,No
+TKT-00221,2025-07-16 09:47:00,2025-07-17 03:12:27,How can I change my notification settings?,Normal,Web form,General Support,17.42,24,No,No
+TKT-00222,2025-06-11 06:24:00,2025-06-11 14:39:06,My order has not arrived by the promised date,High,Email,General Support,8.25,12,No,Yes
+TKT-00223,2025-01-12 22:40:00,2025-01-13 02:12:39,How can I change my notification settings?,High,Phone,General Support,3.54,12,No,No
+TKT-00224,2025-04-19 08:25:00,2025-04-19 16:22:04,I was charged twice for my subscription,Low,Web form,Billing Support,7.95,48,No,No
+TKT-00225,2025-11-29 06:45:00,2025-12-03 02:02:16,Tracking says delivered but I did not receive it,Low,Email,General Support,91.29,48,Yes,No
+TKT-00226,2025-03-20 23:07:00,2025-03-23 15:52:46,The website shows an error when I submit the form,Normal,Email,Technical Support,64.76,24,Yes,No
+TKT-00227,2025-10-11 06:24:00,2025-10-11 18:25:40,The website shows an error when I submit the form,Urgent,Web form,Technical Support,12.03,4,Yes,No
+TKT-00228,2025-05-15 10:54:00,2025-05-15 22:13:43,Please help: does this plan include team access?,Normal,Email,General Support,11.33,24,No,No
+TKT-00229,2025-05-06 21:31:00,2025-05-07 04:39:28,Please explain an unexpected charge on my invoice,High,Email,Billing Support,7.14,12,No,No
+TKT-00230,2025-12-14 19:27:00,2025-12-15 02:55:40,Please help: how can i change my notification settings?,Normal,Email,General Support,7.48,24,No,No
+TKT-00231,2025-10-25 19:24:00,2025-10-26 21:01:36,the mobile app crashes when i open it,High,Email,Technical Support,25.63,12,Yes,No
+TKT-00232,2025-07-19 10:13:00,2025-07-20 00:10:15,The website shows an error when I submit the form,High,Email,Technical Support,13.95,12,Yes,No
+TKT-00233,2025-07-22 11:19:00,2025-07-24 14:27:27,"Hello, the mobile app crashes when i open it",High,Web form,Technical Support,51.14,12,Yes,No
+TKT-00234,2025-06-23 23:11:00,2025-06-24 03:36:55,The verification code never arrives,High,Chat,Account Support,4.43,12,No,No
+TKT-00235,2025-04-03 15:15:00,2025-04-04 04:48:54,I cannot reset my password,Normal,Web form,Account Support,13.57,24,No,No
+TKT-00236,2025-05-27 16:46:00,2025-05-28 15:21:44,I cannot upload a file,Urgent,Email,Technical Support,22.6,4,Yes,No
+TKT-00237,2025-11-28 03:09:00,2025-11-29 18:01:25,"Hello, my order has not arrived by the promised date",Low,Phone,General Support,38.87,48,No,No
+TKT-00238,2025-06-10 03:03:00,2025-06-10 21:16:39,How can I change my notification settings?,Low,Chat,General Support,18.23,48,No,No
+TKT-00239,2025-02-15 14:56:00,2025-02-16 13:32:17,"Hello, the verification code never arrives",Normal,Email,Account Support,22.6,24,No,No
+TKT-00240,2025-07-20 22:12:00,2025-07-22 02:06:54,I need to update the payment method,Normal,Email,Billing Support,27.92,24,Yes,No
+TKT-00241,2025-07-13 07:07:00,2025-07-13 18:00:20,how can i change my notification settings?,Low,Phone,General Support,10.89,48,No,No
+TKT-00242,2025-05-15 07:56:00,2025-05-15 14:45:14,My account is locked after several login attempts,Normal,Email,Account Support,6.82,24,No,No
+TKT-00243,2025-07-19 12:11:00,2025-07-20 01:25:18,Please help: the package arrived damaged,High,Web form,General Support,13.24,12,Yes,No
+TKT-00244,2025-12-09 05:07:00,2025-12-13 16:19:35,Please explain an unexpected charge on my invoice,Low,Email,Billing Support,107.21,48,Yes,No
+TKT-00245,2025-01-04 04:56:00,2025-01-04 11:53:59,How can I change my notification settings?,Normal,Email,General Support,6.97,24,No,No
+TKT-00246,2025-01-03 07:06:00,2025-01-03 23:17:13,How can I change my notification settings?,Normal,Email,General Support,16.19,24,No,No
+TKT-00247,2025-05-01 06:23:00,2025-05-01 16:40:57,Please explain an unexpected charge on my invoice,Urgent,Phone,Billing Support,10.3,4,Yes,No
+TKT-00248,2025-07-19 14:23:00,2025-07-21 13:29:19,My refund has not arrived yet,Low,Web form,Billing Support,47.11,48,No,No
+TKT-00249,2025-02-10 23:13:00,2025-02-14 13:08:42,The website shows an error when I submit the form,Normal,Email,Technical Support,85.93,24,Yes,No
+TKT-00250,2025-08-30 21:42:00,2025-08-31 18:52:40,Can you update the delivery address?,Normal,Web form,General Support,21.18,24,No,Yes
+TKT-00251,2025-02-01 06:50:00,2025-02-01 18:43:23,The mobile app crashes when I open it,Normal,Chat,Technical Support,11.89,24,No,No
+TKT-00252,2025-08-13 13:10:00,2025-08-14 05:58:16,can you update the delivery address?,High,Email,General Support,16.8,12,Yes,No
+TKT-00253,2025-07-27 20:42:00,2025-07-28 05:07:26,the package arrived damaged,High,Web form,General Support,8.42,12,No,Yes
+TKT-00254,2025-11-16 03:10:00,2025-11-16 15:06:11,Where can I find the setup guide?,Urgent,Email,General Support,11.94,4,Yes,No
+TKT-00255,2025-01-23 17:17:00,2025-01-25 15:56:02,The package arrived damaged,Normal,Chat,General Support,46.65,24,Yes,Yes
+TKT-00256,2025-10-16 19:19:00,2025-10-17 11:38:59,My refund has not arrived yet,High,Phone,Billing Support,16.33,12,Yes,Yes
+TKT-00257,2025-06-10 09:11:00,2025-06-10 12:11:35,please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,3.01,24,No,Yes
+TKT-00258,2025-02-18 07:18:00,2025-02-18 16:39:18,I want to stop the renewal,High,Chat,Billing Support,9.36,12,No,No
+TKT-00259,2025-04-22 19:28:00,2025-04-25 23:32:04,The mobile app crashes when I open it,High,Email,Technical Support,76.07,12,Yes,No
+TKT-00260,2025-03-14 09:44:00,2025-03-15 13:52:04,The website shows an error when I submit the form,Low,Chat,Technical Support,28.13,48,No,No
+TKT-00261,2025-11-19 07:46:00,2025-11-19 17:19:02,I want to stop the renewal,High,Email,Billing Support,9.55,12,No,No
+TKT-00262,2025-11-12 07:44:00,2025-11-12 20:28:38,The page keeps freezing during checkout,High,Email,Technical Support,12.74,12,Yes,No
+TKT-00263,2025-12-06 11:37:00,2025-12-06 14:30:59,I was charged twice for my subscription,High,Chat,Billing Support,2.9,12,No,No
+TKT-00264,2025-09-25 16:07:00,2025-09-25 23:19:51,I was charged twice for my subscription,High,Email,Billing Support,7.21,12,No,No
+TKT-00265,2025-10-03 21:48:00,2025-10-05 08:46:03,The mobile app crashes when I open it,Low,Web form,Technical Support,34.97,48,No,No
+TKT-00266,2025-06-17 17:27:00,2025-06-18 09:44:52,please explain an unexpected charge on my invoice,Low,Email,Billing Support,16.3,48,No,No
+TKT-00267,2025-12-11 08:31:00,2025-12-11 14:59:29,My refund has not arrived yet,Normal,Email,Billing Support,6.47,24,No,No
+TKT-00268,2025-06-26 18:30:00,2025-06-28 07:34:31,Please explain an unexpected charge on my invoice,Urgent,Chat,Billing Support,37.08,4,Yes,No
+TKT-00269,2025-01-10 21:00:00,2025-01-11 13:01:31,I was charged twice for my subscription,Low,Phone,Billing Support,16.03,48,No,Yes
+TKT-00270,2025-02-10 14:19:00,2025-02-11 00:50:18,How do I close my account?,Normal,Chat,Billing Support,10.52,24,No,No
+TKT-00271,2025-12-30 11:51:00,2025-12-30 23:55:13,The verification code never arrives,Normal,Email,Account Support,12.07,24,No,No
+TKT-00272,2025-07-15 04:50:00,2025-07-15 14:09:57,"Hello, tracking says delivered but i did not receive it",Urgent,Email,General Support,9.33,4,Yes,Yes
+TKT-00273,2025-09-21 19:47:00,2025-09-22 11:36:25,I was billed after cancelling,High,Email,Billing Support,15.82,12,Yes,No
+TKT-00274,2025-07-05 23:23:00,2025-07-06 11:03:01,My order has not arrived by the promised date,Normal,Email,General Support,11.67,24,No,No
+TKT-00275,2025-11-16 04:06:00,2025-11-16 13:36:18,I need to update the payment method,Normal,Email,Billing Support,9.51,24,No,No
+TKT-00276,2025-11-08 11:34:00,2025-11-08 12:45:34,Does this plan include team access?,High,Chat,General Support,1.19,12,No,No
+TKT-00277,2025-05-17 14:51:00,2025-05-18 03:05:21,Does this plan include team access?,Normal,Email,General Support,12.24,24,No,No
+TKT-00278,2025-10-26 18:18:00,2025-10-27 12:25:54,My refund has not arrived yet,Normal,Email,Billing Support,18.13,24,No,No
+TKT-00279,2025-09-21 19:03:00,2025-09-22 16:33:44,Can you update the delivery address?,Urgent,Phone,General Support,21.51,4,Yes,Yes
+TKT-00280,2025-10-01 17:13:00,2025-10-02 14:30:21,I cannot reset my password,Normal,Email,Account Support,21.29,24,No,No
+TKT-00281,2025-08-24 22:36:00,2025-08-25 06:00:01,Where can I find the setup guide?,High,Chat,General Support,7.4,12,No,No
+TKT-00282,2025-08-10 22:36:00,2025-08-13 02:53:53,Can you update the delivery address?,Normal,Chat,General Support,52.3,24,Yes,No
+TKT-00283,2025-05-31 16:22:00,2025-06-04 06:16:57,The website shows an error when I submit the form,High,Chat,Technical Support,85.92,12,Yes,No
+TKT-00284,2025-07-16 15:57:00,2025-07-17 05:48:56,Please help: my refund has not arrived yet,High,Email,Billing Support,13.87,12,Yes,No
+TKT-00285,2025-04-23 13:19:00,2025-04-23 17:32:34,My refund has not arrived yet,Normal,Email,Billing Support,4.23,24,No,Yes
+TKT-00286,2025-02-06 09:12:00,2025-02-06 12:58:10,How can I change my notification settings?,High,Web form,General Support,3.77,12,No,No
+TKT-00287,2025-01-17 13:59:00,2025-01-18 12:40:01,Tracking says delivered but I did not receive it,Normal,Web form,General Support,22.68,24,No,No
+TKT-00288,2025-12-01 07:20:00,2025-12-01 19:06:36,Does this plan include team access?,Normal,Chat,General Support,11.78,24,No,No
+TKT-00289,2025-03-30 12:35:00,2025-03-30 22:04:15,The verification code never arrives,High,Email,Account Support,9.49,12,No,No
+TKT-00290,2025-03-23 13:15:00,2025-03-25 03:48:24,Can you update the delivery address?,Low,Phone,General Support,38.56,48,No,No
+TKT-00291,2025-10-29 04:54:00,2025-10-29 07:34:24,Does this plan include team access?,Normal,Email,General Support,2.67,24,No,No
+TKT-00292,2025-04-28 12:32:00,2025-05-01 22:19:14,I cannot upload a file,Low,Email,Technical Support,81.79,48,Yes,No
+TKT-00293,2025-01-19 01:46:00,2025-01-20 08:25:09,Can you update the delivery address?,High,Chat,General Support,30.65,12,Yes,No
+TKT-00294,2025-12-21 12:47:00,2025-12-22 22:13:37,Tracking says delivered but I did not receive it,Normal,Chat,General Support,33.44,24,Yes,No
+TKT-00295,2025-02-13 21:16:00,2025-02-14 00:45:35,My refund has not arrived yet,High,Phone,Billing Support,3.49,12,No,Yes
+TKT-00296,2025-06-11 04:32:00,2025-06-11 15:32:41,"Hello, tracking says delivered but i did not receive it",Low,Email,General Support,11.01,48,No,No
+TKT-00297,2025-08-26 06:45:00,2025-08-26 10:00:46,Please cancel my subscription,Normal,Web form,Billing Support,3.26,24,No,No
+TKT-00298,2025-08-31 12:55:00,2025-08-31 22:28:38,My order has not arrived by the promised date,High,Chat,General Support,9.56,12,No,No
+TKT-00299,2025-06-12 00:35:00,2025-06-13 11:32:14,The package arrived damaged,Urgent,Email,General Support,34.95,4,Yes,No
+TKT-00300,2025-06-11 08:35:00,2025-06-11 14:57:28,I need to update the payment method,High,Web form,Billing Support,6.37,12,No,No
+TKT-00301,2025-09-29 21:44:00,2025-10-02 10:42:48,Please help: i cannot upload a file,Normal,Chat,Technical Support,60.98,24,Yes,No
+TKT-00302,2025-05-04 08:41:00,2025-05-06 00:06:00,I cannot access my account after changing email,Normal,Chat,Account Support,39.42,24,Yes,Yes
+TKT-00303,2025-01-14 10:28:00,2025-01-15 03:46:46,"Hi, my order has not arrived by the promised date",Normal,Chat,General Support,17.31,24,No,No
+TKT-00304,2025-05-21 20:11:00,2025-05-22 06:55:04,Please help: the verification code never arrives,Urgent,Chat,Account Support,10.73,4,Yes,No
+TKT-00305,2025-07-01 20:02:00,2025-07-02 20:27:30,I cannot access my account after changing email,Normal,Chat,Account Support,24.43,24,Yes,No
+TKT-00306,2025-07-26 13:46:00,2025-07-26 20:27:36,The website shows an error when I submit the form,High,Email,Technical Support,6.69,12,No,No
+TKT-00307,2025-08-21 05:44:00,2025-08-21 20:26:05,I need to update the payment method,Normal,Email,Billing Support,14.7,24,No,No
+TKT-00308,2025-03-12 15:33:00,2025-03-13 01:13:06,Please help: the verification code never arrives,Normal,Chat,Account Support,9.67,24,No,Yes
+TKT-00309,2025-01-16 03:00:00,2025-01-16 06:42:15,Where can I find the setup guide?,Low,Web form,General Support,3.7,48,No,Yes
+TKT-00310,2025-01-29 22:58:00,2025-01-30 03:58:47,How do I close my account?,High,Email,Billing Support,5.01,12,No,No
+TKT-00311,2025-05-22 23:05:00,2025-05-23 15:50:39,I want to stop the renewal,Urgent,Chat,Billing Support,16.76,4,Yes,No
+TKT-00312,2025-07-22 13:47:00,2025-07-23 16:05:50,I was charged twice for my subscription,Normal,Email,Billing Support,26.31,24,Yes,No
+TKT-00313,2025-01-25 04:48:00,2025-01-26 07:30:15,The mobile app crashes when I open it,High,Email,Technical Support,26.7,12,Yes,No
+TKT-00314,2025-05-26 14:35:00,2025-05-26 20:47:53,I was charged twice for my subscription,Normal,Email,Billing Support,6.21,24,No,Yes
+TKT-00315,2025-12-14 14:58:00,2025-12-15 05:27:35,My account is locked after several login attempts,High,Chat,Account Support,14.49,12,Yes,No
+TKT-00316,2025-01-17 21:06:00,2025-01-18 02:14:40,"Hi, the verification code never arrives",Normal,Web form,Account Support,5.14,24,No,No
+TKT-00317,2025-10-10 10:02:00,2025-10-12 04:37:56,I cannot access my account after changing email,High,Chat,Account Support,42.6,12,Yes,No
+TKT-00318,2025-01-15 13:12:00,2025-01-15 23:05:08,Please help: how do i close my account?,High,Web form,Billing Support,9.89,12,No,No
+TKT-00319,2025-02-02 16:22:00,2025-02-03 00:27:38,Please cancel my subscription,Normal,Email,Billing Support,8.09,24,No,No
+TKT-00320,2025-12-21 00:43:00,2025-12-21 19:32:45,The mobile app crashes when I open it,Normal,Email,Technical Support,18.83,24,No,No
+TKT-00321,2025-12-09 14:50:00,2025-12-10 12:52:11,How do I close my account?,Normal,Chat,Billing Support,22.04,24,No,No
+TKT-00322,2025-01-31 21:44:00,2025-02-02 06:02:48,Tracking says delivered but I did not receive it,Normal,Phone,General Support,32.31,24,Yes,No
+TKT-00323,2025-11-10 14:25:00,2025-11-11 04:59:46,I was charged twice for my subscription,High,Email,Billing Support,14.58,12,Yes,No
+TKT-00324,2025-01-24 11:43:00,2025-01-26 05:27:46,Please help: my order has not arrived by the promised date,High,Chat,General Support,41.75,12,Yes,No
+TKT-00325,2025-01-15 23:27:00,2025-01-16 11:36:29,I cannot reset my password,High,Email,Account Support,12.16,12,Yes,No
+TKT-00326,2025-09-10 19:23:00,2025-09-12 08:52:00,"Hello, the page keeps freezing during checkout",Normal,Email,Technical Support,37.48,24,Yes,No
+TKT-00327,2025-11-07 10:14:00,2025-11-09 00:11:23,I need to update the payment method,Normal,Email,Billing Support,37.96,24,Yes,No
+TKT-00328,2025-08-24 15:00:00,2025-08-25 08:14:28,Please help: i cannot upload a file,Normal,Email,Technical Support,17.24,24,No,Yes
+TKT-00329,2025-06-17 05:15:00,2025-06-20 02:49:36,The package arrived damaged,High,Email,General Support,69.58,12,Yes,No
+TKT-00330,2025-10-02 13:09:00,2025-10-03 23:16:09,The website shows an error when I submit the form,Low,Chat,Technical Support,34.12,48,No,No
+TKT-00331,2025-06-23 21:24:00,2025-06-24 12:42:08,The package arrived damaged,Normal,Phone,General Support,15.3,24,No,No
+TKT-00332,2025-06-08 07:16:00,2025-06-09 01:43:37,The verification code never arrives,Normal,Chat,Account Support,18.46,24,No,No
+TKT-00333,2025-07-14 04:22:00,2025-07-14 10:13:19,I was charged twice for my subscription,Low,Email,Billing Support,5.86,48,No,No
+TKT-00334,2025-12-18 05:37:00,2025-12-18 12:24:59,Please help: the package arrived damaged,Normal,Phone,General Support,6.8,24,No,No
+TKT-00335,2025-08-24 03:27:00,2025-08-24 19:29:35,"Hello, my order has not arrived by the promised date",High,Phone,General Support,16.04,12,Yes,No
+TKT-00336,2025-10-25 12:03:00,2025-10-26 19:12:29,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,31.16,24,Yes,No
+TKT-00337,2025-02-05 08:32:00,2025-02-06 19:47:30,My account is locked after several login attempts,Low,Web form,Account Support,35.26,48,No,No
+TKT-00338,2025-01-13 02:44:00,2025-01-13 10:08:03,My refund has not arrived yet,Normal,Phone,Billing Support,7.4,24,No,No
+TKT-00339,2025-07-24 13:26:00,2025-07-25 08:36:24,The package arrived damaged,Normal,Email,General Support,19.17,24,No,No
+TKT-00340,2025-12-25 20:28:00,2025-12-26 02:10:56,I cannot access my account after changing email,Low,Chat,Account Support,5.72,48,No,No
+TKT-00341,2025-12-24 19:10:00,2025-12-26 04:38:42,My refund has not arrived yet,Low,Phone,Billing Support,33.48,48,No,No
+TKT-00342,2025-06-09 22:51:00,2025-06-11 05:44:26,Tracking says delivered but I did not receive it,Normal,Chat,General Support,30.89,24,Yes,No
+TKT-00343,2025-01-22 20:45:00,2025-01-22 22:56:34,I cannot reset my password,Low,Email,Account Support,2.19,48,No,No
+TKT-00344,2025-08-11 11:10:00,2025-08-12 02:34:26,My refund has not arrived yet,Normal,Email,Billing Support,15.41,24,No,No
+TKT-00345,2025-04-25 01:17:00,2025-04-25 13:04:11,I cannot access my account after changing email,High,Phone,Account Support,11.79,12,No,No
+TKT-00346,2025-06-08 23:54:00,2025-06-09 10:22:34,Is this feature available on mobile?,Normal,Chat,General Support,10.48,24,No,No
+TKT-00347,2025-03-04 13:11:00,2025-03-04 18:12:36,My refund has not arrived yet,Normal,Email,Billing Support,5.03,24,No,No
+TKT-00348,2025-04-09 05:59:00,2025-04-13 10:48:14,My order has not arrived by the promised date,Normal,Chat,General Support,100.82,24,Yes,No
+TKT-00349,2025-09-16 06:09:00,2025-09-18 08:54:46,"Hi, my order has not arrived by the promised date",Low,Phone,General Support,50.76,48,Yes,No
+TKT-00350,2025-09-13 17:52:00,2025-09-14 01:34:29,"Hello, i was billed after cancelling",High,Chat,Billing Support,7.71,12,No,No
+TKT-00351,2025-12-03 22:39:00,2025-12-04 08:24:28,I need to update the payment method,Normal,Email,Billing Support,9.76,24,No,No
+TKT-00352,2025-04-20 05:08:00,2025-04-22 13:19:53,I need to update the payment method,Normal,Chat,Billing Support,56.2,24,Yes,No
+TKT-00353,2025-12-09 00:59:00,2025-12-09 15:02:07,The mobile app crashes when I open it,Low,Chat,Technical Support,14.05,48,No,No
+TKT-00354,2025-05-20 19:26:00,2025-05-24 00:58:53,The package arrived damaged,Normal,Email,General Support,77.55,24,Yes,No
+TKT-00355,2025-10-19 14:51:00,2025-10-19 18:09:58,My refund has not arrived yet,Low,Email,Billing Support,3.32,48,No,Yes
+TKT-00356,2025-08-21 06:29:00,2025-08-22 17:57:57,Please cancel my subscription,Normal,Email,Billing Support,35.48,24,Yes,No
+TKT-00357,2025-12-22 19:40:00,2025-12-22 22:31:20,where can i find the setup guide?,High,Web form,General Support,2.86,12,No,No
+TKT-00358,2025-01-11 17:08:00,2025-01-13 00:09:22,The website shows an error when I submit the form,Normal,Chat,Technical Support,31.02,24,Yes,No
+TKT-00359,2025-11-30 16:47:00,2025-12-02 01:30:11,Tracking says delivered but I did not receive it,Normal,Email,General Support,32.72,24,Yes,No
+TKT-00360,2025-10-23 13:35:00,2025-10-25 23:33:54,My order has not arrived by the promised date,Low,Email,General Support,57.98,48,Yes,No
+TKT-00361,2025-05-16 00:04:00,2025-05-16 15:58:55,The mobile app crashes when I open it,High,Phone,Technical Support,15.92,12,Yes,No
+TKT-00362,2025-01-03 10:15:00,2025-01-06 00:10:37,Please help: i need to update the payment method,Normal,Chat,Billing Support,61.93,24,Yes,No
+TKT-00363,2025-10-02 05:11:00,2025-10-03 03:29:21,The package arrived damaged,High,Web form,General Support,22.31,12,Yes,No
+TKT-00364,2025-07-14 17:47:00,2025-07-16 03:51:20,"Hello, please cancel my subscription",Normal,Email,Billing Support,34.07,24,Yes,No
+TKT-00365,2025-04-09 00:08:00,2025-04-09 21:57:48,My refund has not arrived yet,Low,Email,Billing Support,21.83,48,No,No
+TKT-00366,2025-02-14 04:32:00,2025-02-14 12:18:16,Can you update the delivery address?,Low,Email,General Support,7.77,48,No,No
+TKT-00367,2025-12-14 16:48:00,2025-12-17 05:27:43,The mobile app crashes when I open it,Low,Chat,Technical Support,60.66,48,Yes,No
+TKT-00368,2025-12-29 14:20:00,2025-12-29 17:47:07,Please help: i want to stop the renewal,Normal,Chat,Billing Support,3.45,24,No,No
+TKT-00369,2025-08-31 09:30:00,2025-09-02 08:07:54,"Hi, the page keeps freezing during checkout",Normal,Web form,Technical Support,46.63,24,Yes,No
+TKT-00370,2025-08-17 12:58:00,2025-08-18 10:21:25,The package arrived damaged,High,Chat,General Support,21.39,12,Yes,No
+TKT-00371,2025-01-16 02:57:00,2025-01-16 14:57:04,How can I change my notification settings?,Normal,Phone,General Support,12.0,24,No,No
+TKT-00372,2025-01-19 23:17:00,2025-01-20 10:58:18,The website shows an error when I submit the form,Urgent,Chat,Technical Support,11.69,4,Yes,No
+TKT-00373,2025-03-25 01:25:00,2025-03-26 05:04:37,"Hello, my order has not arrived by the promised date",Low,Chat,General Support,27.66,48,No,No
+TKT-00374,2025-08-15 06:36:00,2025-08-15 09:03:42,How can I change my notification settings?,High,Email,General Support,2.46,12,No,No
+TKT-00375,2025-01-08 10:46:00,2025-01-08 21:17:22,"Hello, the verification code never arrives",Low,Chat,Account Support,10.52,48,No,No
+TKT-00376,2025-07-28 19:49:00,2025-07-29 01:07:05,Please cancel my subscription,Normal,Email,Billing Support,5.3,24,No,No
+TKT-00377,2025-02-16 12:45:00,2025-02-17 02:03:27,"Hello, where can i find the setup guide?",Normal,Email,General Support,13.31,24,No,No
+TKT-00378,2025-08-17 08:08:00,2025-08-18 10:29:34,I was charged twice for my subscription,High,Phone,Billing Support,26.36,12,Yes,No
+TKT-00379,2025-12-30 08:46:00,2025-12-31 08:46:28,My refund has not arrived yet,Low,Chat,Billing Support,24.01,48,No,No
+TKT-00380,2025-06-08 19:00:00,2025-06-09 04:22:55,"Hi, please cancel my subscription",High,Email,Billing Support,9.38,12,No,No
+TKT-00381,2025-04-18 06:01:00,2025-04-19 10:42:21,"Hello, can you update the delivery address?",Normal,Chat,General Support,28.69,24,Yes,No
+TKT-00382,2025-10-16 11:23:00,2025-10-16 22:09:10,Where can I find the setup guide?,Normal,Email,General Support,10.77,24,No,No
+TKT-00383,2025-03-22 10:56:00,2025-03-23 06:53:41,Where can I find the setup guide?,Low,Chat,General Support,19.96,48,No,No
+TKT-00384,2025-08-16 01:27:00,2025-08-16 20:16:32,"Hi, the website shows an error when i submit the form",Urgent,Email,Technical Support,18.83,4,Yes,No
+TKT-00385,2025-06-29 03:07:00,2025-06-29 15:51:35,"Hi, the package arrived damaged",High,Email,General Support,12.74,12,Yes,No
+TKT-00386,2025-05-20 00:32:00,2025-05-23 00:22:38,The mobile app crashes when I open it,Normal,Phone,Technical Support,71.84,24,Yes,No
+TKT-00387,2025-10-22 20:57:00,2025-10-24 00:20:17,"Hi, i need to update the payment method",High,Phone,Billing Support,27.39,12,Yes,No
+TKT-00388,2025-03-19 03:48:00,2025-03-20 06:14:20,I cannot reset my password,Normal,Phone,Account Support,26.44,24,Yes,No
+TKT-00389,2025-07-30 20:26:00,2025-07-31 21:05:25,Please help: i was charged twice for my subscription,Normal,Chat,Billing Support,24.66,24,Yes,No
+TKT-00390,2025-01-13 06:02:00,2025-01-13 18:56:56,How do I close my account?,Low,Chat,Billing Support,12.92,48,No,No
+TKT-00391,2025-04-18 06:18:00,2025-04-18 21:21:26,"Hi, i was billed after cancelling",Low,Email,Billing Support,15.06,48,No,No
+TKT-00392,2025-08-05 14:11:00,2025-08-06 22:55:37,I was charged twice for my subscription,Low,Web form,Billing Support,32.74,48,No,No
+TKT-00393,2025-10-27 00:59:00,2025-10-27 09:35:47,I cannot reset my password,High,Chat,Account Support,8.61,12,No,No
+TKT-00394,2025-11-04 05:50:00,2025-11-06 16:44:52,My order has not arrived by the promised date,High,Chat,General Support,58.91,12,Yes,Yes
+TKT-00395,2025-12-24 23:09:00,2025-12-25 09:04:41,My account is locked after several login attempts,Low,Phone,Account Support,9.93,48,No,No
+TKT-00396,2025-10-05 00:45:00,2025-10-05 15:59:25,I was billed after cancelling,High,Email,Billing Support,15.24,12,Yes,No
+TKT-00397,2025-11-05 10:27:00,2025-11-06 13:48:10,I want to stop the renewal,Low,Chat,Billing Support,27.35,48,No,No
+TKT-00398,2025-10-16 19:35:00,2025-10-19 21:56:23,The page keeps freezing during checkout,Normal,Email,Technical Support,74.36,24,Yes,No
+TKT-00399,2025-01-14 20:41:00,2025-01-15 15:14:11,How can I change my notification settings?,Normal,Chat,General Support,18.55,24,No,No
+TKT-00400,2025-11-12 06:52:00,2025-11-14 11:26:36,I cannot access my account after changing email,Normal,Web form,Account Support,52.58,24,Yes,No
+TKT-00401,2025-10-14 01:33:00,2025-10-14 13:56:54,My refund has not arrived yet,Normal,Email,Billing Support,12.4,24,No,No
+TKT-00402,2025-03-21 16:57:00,2025-03-22 21:59:42,Please help: tracking says delivered but i did not receive it,High,Email,General Support,29.05,12,Yes,No
+TKT-00403,2025-08-01 18:59:00,2025-08-03 05:22:48,The website shows an error when I submit the form,High,Chat,Technical Support,34.4,12,Yes,No
+TKT-00404,2025-10-07 14:41:00,2025-10-11 01:17:03,The page keeps freezing during checkout,Normal,Chat,Technical Support,82.6,24,Yes,No
+TKT-00405,2025-03-30 17:40:00,2025-03-31 13:30:15,My order has not arrived by the promised date,Low,Email,General Support,19.84,48,No,No
+TKT-00406,2025-07-15 17:24:00,2025-07-16 01:24:29,I cannot reset my password,High,Email,Account Support,8.01,12,No,No
+TKT-00407,2025-12-18 13:55:00,2025-12-19 02:13:50,Please cancel my subscription,Low,Email,Billing Support,12.31,48,No,No
+TKT-00408,2025-10-27 23:22:00,2025-10-29 17:27:35,The package arrived damaged,Normal,Email,General Support,42.09,24,Yes,No
+TKT-00409,2025-02-20 16:08:00,2025-02-20 23:51:27,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,7.72,24,No,No
+TKT-00410,2025-05-26 12:55:00,2025-05-27 10:06:22,Tracking says delivered but I did not receive it,Normal,Email,General Support,21.19,24,No,No
+TKT-00411,2025-04-01 13:45:00,2025-04-03 07:43:58,I cannot upload a file,Low,Email,Technical Support,41.98,48,No,No
+TKT-00412,2025-02-11 07:58:00,2025-02-11 12:41:49,I was charged twice for my subscription,Normal,Email,Billing Support,4.73,24,No,No
+TKT-00413,2025-02-09 22:53:00,2025-02-10 03:32:17,Please cancel my subscription,Normal,Email,Billing Support,4.65,24,No,No
+TKT-00414,2025-01-27 09:22:00,2025-01-27 17:47:19,Is this feature available on mobile?,Normal,Chat,General Support,8.42,24,No,No
+TKT-00415,2025-08-21 08:52:00,2025-08-21 17:13:20,I want to stop the renewal,Normal,Email,Billing Support,8.36,24,No,No
+TKT-00416,2025-02-03 18:08:00,2025-02-05 08:43:56,Tracking says delivered but I did not receive it,High,Chat,General Support,38.6,12,Yes,No
+TKT-00417,2025-06-16 08:11:00,2025-06-16 14:02:37,"Hello, my order has not arrived by the promised date",Normal,Phone,General Support,5.86,24,No,Yes
+TKT-00418,2025-09-18 13:10:00,2025-09-19 18:57:47,Tracking says delivered but I did not receive it,Normal,Chat,General Support,29.8,24,Yes,No
+TKT-00419,2025-08-02 01:28:00,2025-08-02 21:30:51,I need to update the payment method,Normal,Web form,Billing Support,20.05,24,No,No
+TKT-00420,2025-10-02 10:04:00,2025-10-03 00:06:29,The verification code never arrives,High,Chat,Account Support,14.04,12,Yes,No
+TKT-00421,2025-03-24 23:39:00,2025-03-25 23:22:49,The mobile app crashes when I open it,High,Email,Technical Support,23.73,12,Yes,No
+TKT-00422,2025-01-27 00:57:00,2025-01-27 16:49:58,I need to update the payment method,Low,Chat,Billing Support,15.88,48,No,No
+TKT-00423,2025-02-17 01:48:00,2025-02-17 13:15:10,I cannot reset my password,High,Chat,Account Support,11.45,12,No,No
+TKT-00424,2025-05-11 04:22:00,2025-05-11 15:02:59,I need to update the payment method,Urgent,Chat,Billing Support,10.68,4,Yes,Yes
+TKT-00425,2025-09-30 19:41:00,2025-10-01 03:56:57,I was charged twice for my subscription,Normal,Email,Billing Support,8.27,24,No,No
+TKT-00426,2025-08-27 19:47:00,2025-08-28 11:32:31,The website shows an error when I submit the form,Normal,Chat,Technical Support,15.76,24,No,No
+TKT-00427,2025-02-04 00:38:00,2025-02-06 17:20:12,The website shows an error when I submit the form,Normal,Phone,Technical Support,64.7,24,Yes,No
+TKT-00428,2025-11-15 11:33:00,2025-11-15 15:50:09,"Hello, does this plan include team access?",High,Email,General Support,4.29,12,No,No
+TKT-00429,2025-05-29 03:57:00,2025-05-29 15:11:34,Does this plan include team access?,Normal,Email,General Support,11.24,24,No,No
+TKT-00430,2025-08-13 04:53:00,2025-08-13 15:07:29,How can I change my notification settings?,High,Email,General Support,10.24,12,No,No
+TKT-00431,2025-05-07 15:36:00,2025-05-08 02:17:29,"Hello, my refund has not arrived yet",Normal,Email,Billing Support,10.69,24,No,No
+TKT-00432,2025-06-09 13:11:00,2025-06-10 14:59:09,I need to update the payment method,High,Phone,Billing Support,25.8,12,Yes,No
+TKT-00433,2025-10-19 15:27:00,2025-10-20 12:20:16,"Hello, i cannot access my account after changing email",Normal,Phone,Account Support,20.89,24,No,No
+TKT-00434,2025-10-22 18:41:00,2025-10-23 05:20:16,The website shows an error when I submit the form,Normal,Email,Technical Support,10.65,24,No,No
+TKT-00435,2025-10-08 12:04:00,2025-10-11 16:05:09,"Hello, the page keeps freezing during checkout",High,Chat,Technical Support,76.02,12,Yes,No
+TKT-00436,2025-04-19 09:07:00,2025-04-19 15:32:05,I cannot reset my password,Normal,Phone,Account Support,6.42,24,No,No
+TKT-00437,2025-03-22 11:42:00,2025-03-23 16:55:27,"Hello, the page keeps freezing during checkout",Normal,Email,Technical Support,29.22,24,Yes,Yes
+TKT-00438,2025-01-27 23:23:00,2025-01-29 00:20:05,Please help: my order has not arrived by the promised date,Urgent,Chat,General Support,24.95,4,Yes,No
+TKT-00439,2025-01-20 00:17:00,2025-01-20 11:07:40,Tracking says delivered but I did not receive it,Normal,Chat,General Support,10.84,24,No,No
+TKT-00440,2025-02-15 12:23:00,2025-02-15 17:36:40,Does this plan include team access?,High,Chat,General Support,5.23,12,No,No
+TKT-00441,2025-12-22 17:08:00,2025-12-23 07:03:16,My account is locked after several login attempts,Normal,Chat,Account Support,13.92,24,No,No
+TKT-00442,2025-04-18 18:31:00,2025-04-19 02:27:09,Where can I find the setup guide?,Normal,Web form,General Support,7.94,24,No,No
+TKT-00443,2025-04-26 20:31:00,2025-04-27 07:25:53,Can you update the delivery address?,Low,Web form,General Support,10.91,48,No,No
+TKT-00444,2025-06-23 03:17:00,2025-06-23 11:12:59,Please help: the verification code never arrives,Normal,Email,Account Support,7.93,24,No,No
+TKT-00445,2025-10-03 15:41:00,2025-10-04 02:13:43,Is this feature available on mobile?,High,Web form,General Support,10.55,12,No,No
+TKT-00446,2025-06-24 21:16:00,2025-06-25 22:35:13,The package arrived damaged,Normal,Email,General Support,25.32,24,Yes,No
+TKT-00447,2025-02-16 18:36:00,2025-02-17 04:42:38,"Hi, how do i close my account?",High,Chat,Billing Support,10.11,12,No,No
+TKT-00448,2025-02-09 11:25:00,2025-02-10 03:51:03,I cannot access my account after changing email,Normal,Phone,Account Support,16.43,24,No,No
+TKT-00449,2025-04-17 04:03:00,2025-04-18 18:11:41,Is this feature available on mobile?,High,Web form,General Support,38.14,12,Yes,No
+TKT-00450,2025-06-21 04:57:00,2025-06-22 09:11:00,My account is locked after several login attempts,Low,Chat,Account Support,28.23,48,No,Yes
+TKT-00451,2025-12-07 17:25:00,2025-12-07 23:59:29,"Hello, tracking says delivered but i did not receive it",Normal,Chat,General Support,6.57,24,No,No
+TKT-00452,2025-04-09 20:08:00,2025-04-11 07:14:43,Tracking says delivered but I did not receive it,Low,Email,General Support,35.11,48,No,Yes
+TKT-00453,2025-08-02 07:20:00,2025-08-03 11:53:48,The mobile app crashes when I open it,Low,Web form,Technical Support,28.56,48,No,No
+TKT-00454,2025-03-30 14:01:00,2025-04-01 11:32:57,Can you update the delivery address?,Low,Email,General Support,45.53,48,No,No
+TKT-00455,2025-02-10 15:26:00,2025-02-11 02:34:14,Is this feature available on mobile?,Normal,Email,General Support,11.14,24,No,Yes
+TKT-00456,2025-10-24 15:16:00,2025-10-25 10:28:05,My order has not arrived by the promised date,Normal,Chat,General Support,19.2,24,No,No
+TKT-00457,2025-09-13 16:35:00,2025-09-14 11:06:16,Does this plan include team access?,Normal,Email,General Support,18.52,24,No,No
+TKT-00458,2025-11-06 04:24:00,2025-11-07 07:19:22,Please explain an unexpected charge on my invoice,Low,Email,Billing Support,26.92,48,No,No
+TKT-00459,2025-02-14 23:38:00,2025-02-15 05:03:05,"Hi, i was billed after cancelling",High,Chat,Billing Support,5.42,12,No,No
+TKT-00460,2025-08-09 14:08:00,2025-08-10 15:23:29,My refund has not arrived yet,Normal,Web form,Billing Support,25.26,24,Yes,No
+TKT-00461,2025-10-10 00:09:00,2025-10-11 00:51:30,Can you update the delivery address?,Normal,Chat,General Support,24.71,24,Yes,No
+TKT-00462,2025-05-13 18:10:00,2025-05-14 21:13:52,My order has not arrived by the promised date,Normal,Chat,General Support,27.06,24,Yes,No
+TKT-00463,2025-09-21 04:17:00,2025-09-21 13:43:52,"Hello, i cannot upload a file",High,Email,Technical Support,9.45,12,No,No
+TKT-00464,2025-12-15 16:56:00,2025-12-15 20:39:16,I was billed after cancelling,Normal,Chat,Billing Support,3.72,24,No,No
+TKT-00465,2025-10-07 10:38:00,2025-10-09 16:02:12,The package arrived damaged,Normal,Chat,General Support,53.4,24,Yes,No
+TKT-00466,2025-10-19 17:36:00,2025-10-20 02:28:55,How do I close my account?,High,Chat,Billing Support,8.88,12,No,No
+TKT-00467,2025-01-20 23:45:00,2025-01-24 04:59:46,The package arrived damaged,Normal,Web form,General Support,77.25,24,Yes,Yes
+TKT-00468,2025-11-16 14:55:00,2025-11-18 16:21:16,The mobile app crashes when I open it,Normal,Chat,Technical Support,49.44,24,Yes,Yes
+TKT-00469,2025-10-18 03:13:00,2025-10-18 15:48:41,please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,12.59,24,No,No
+TKT-00470,2025-08-16 22:28:00,2025-08-17 03:45:30,How do I close my account?,Low,Email,Billing Support,5.29,48,No,No
+TKT-00471,2025-11-27 05:28:00,2025-11-28 16:38:35,The package arrived damaged,Normal,Web form,General Support,35.18,24,Yes,No
+TKT-00472,2025-04-14 05:20:00,2025-04-14 10:55:38,My refund has not arrived yet,Normal,Chat,Billing Support,5.59,24,No,No
+TKT-00473,2025-02-12 22:42:00,2025-02-13 18:36:22,I cannot access my account after changing email,Low,Chat,Account Support,19.91,48,No,No
+TKT-00474,2025-04-27 08:13:00,2025-04-29 10:23:30,"Hello, the page keeps freezing during checkout",Low,Web form,Technical Support,50.18,48,Yes,No
+TKT-00475,2025-07-27 18:21:00,2025-07-28 06:09:01,Does this plan include team access?,Normal,Email,General Support,11.8,24,No,No
+TKT-00476,2025-05-10 10:37:00,2025-05-10 18:52:33,Is this feature available on mobile?,Normal,Chat,General Support,8.26,24,No,No
+TKT-00477,2025-10-24 03:47:00,2025-10-24 08:02:18,I was billed after cancelling,Normal,Web form,Billing Support,4.26,24,No,No
+TKT-00478,2025-11-16 07:57:00,2025-11-16 10:31:56,Where can I find the setup guide?,High,Email,General Support,2.58,12,No,No
+TKT-00479,2025-11-27 07:33:00,2025-11-27 14:26:40,Please help: i need to update the payment method,Normal,Email,Billing Support,6.89,24,No,No
+TKT-00480,2025-12-18 16:13:00,2025-12-18 23:27:18,Where can I find the setup guide?,Low,Phone,General Support,7.24,48,No,No
+TKT-00481,2025-12-15 21:43:00,2025-12-16 19:32:26,"Hi, tracking says delivered but i did not receive it",Normal,Email,General Support,21.82,24,No,No
+TKT-00482,2025-09-03 21:35:00,2025-09-04 07:57:04,Please cancel my subscription,High,Chat,Billing Support,10.37,12,No,No
+TKT-00483,2025-01-05 21:51:00,2025-01-06 06:52:03,I want to stop the renewal,Low,Chat,Billing Support,9.02,48,No,No
+TKT-00484,2025-08-09 10:05:00,2025-08-10 11:00:55,"Hello, my order has not arrived by the promised date",Urgent,Chat,General Support,24.93,4,Yes,No
+TKT-00485,2025-03-13 06:33:00,2025-03-13 15:27:55,i cannot reset my password,High,Chat,Account Support,8.92,12,No,No
+TKT-00486,2025-05-29 10:38:00,2025-05-29 15:39:26,Is this feature available on mobile?,Normal,Chat,General Support,5.02,24,No,No
+TKT-00487,2025-06-17 04:08:00,2025-06-17 18:56:26,I need to update the payment method,High,Email,Billing Support,14.81,12,Yes,No
+TKT-00488,2025-03-26 16:01:00,2025-03-27 05:34:04,Please help: i was charged twice for my subscription,Normal,Email,Billing Support,13.55,24,No,Yes
+TKT-00489,2025-08-09 22:05:00,2025-08-10 00:15:29,"Hi, how can i change my notification settings?",Normal,Email,General Support,2.17,24,No,No
+TKT-00490,2025-09-25 01:21:00,2025-09-25 12:51:14,Is this feature available on mobile?,Normal,Email,General Support,11.5,24,No,No
+TKT-00491,2025-03-18 19:55:00,2025-03-19 14:43:45,Please cancel my subscription,Low,Email,Billing Support,18.81,48,No,No
+TKT-00492,2025-03-23 08:39:00,2025-03-23 13:04:25,My account is locked after several login attempts,Low,Phone,Account Support,4.42,48,No,No
+TKT-00493,2025-11-20 20:20:00,2025-11-21 14:54:52,I need to update the payment method,Normal,Chat,Billing Support,18.58,24,No,No
+TKT-00494,2025-04-23 20:33:00,2025-04-24 00:22:59,I cannot access my account after changing email,High,Email,Account Support,3.83,12,No,No
+TKT-00495,2025-06-29 00:25:00,2025-06-29 12:17:50,I want to stop the renewal,Normal,Email,Billing Support,11.88,24,No,No
+TKT-00496,2025-09-17 11:52:00,2025-09-18 00:35:33,I want to stop the renewal,Low,Email,Billing Support,12.73,48,No,No
+TKT-00497,2025-07-07 22:47:00,2025-07-07 23:58:00,Is this feature available on mobile?,High,Email,General Support,1.18,12,No,No
+TKT-00498,2025-03-30 12:26:00,2025-03-30 20:38:19,Please explain an unexpected charge on my invoice,High,Chat,Billing Support,8.21,12,No,No
+TKT-00499,2025-02-08 12:50:00,2025-02-08 23:52:52,The package arrived damaged,High,Web form,General Support,11.05,12,No,No
+TKT-00500,2025-11-06 02:47:00,2025-11-06 10:39:27,Please help: how can i change my notification settings?,Normal,Email,General Support,7.87,24,No,No
+TKT-00501,2025-02-25 15:03:00,2025-02-26 17:52:22,"Hi, i cannot upload a file",Normal,Email,Technical Support,26.82,24,Yes,No
+TKT-00502,2025-09-24 07:51:00,2025-09-24 15:15:54,The verification code never arrives,Normal,Chat,Account Support,7.42,24,No,No
+TKT-00503,2025-08-02 03:53:00,2025-08-02 15:04:25,Please help: where can i find the setup guide?,Normal,Chat,General Support,11.19,24,No,No
+TKT-00504,2025-11-07 20:28:00,2025-11-09 19:07:15,I cannot upload a file,Low,Email,Technical Support,46.65,48,No,No
+TKT-00505,2025-04-26 12:41:00,2025-04-29 11:23:17,Please help: tracking says delivered but i did not receive it,High,Chat,General Support,70.7,12,Yes,Yes
+TKT-00506,2025-10-14 09:04:00,2025-10-15 00:05:09,Can you update the delivery address?,Normal,Email,General Support,15.02,24,No,No
+TKT-00507,2025-05-04 02:15:00,2025-05-05 16:04:15,"Hi, the website shows an error when i submit the form",Normal,Email,Technical Support,37.82,24,Yes,No
+TKT-00508,2025-08-12 09:40:00,2025-08-12 20:51:06,"Hello, the verification code never arrives",Normal,Chat,Account Support,11.19,24,No,No
+TKT-00509,2025-05-26 02:50:00,2025-05-26 15:37:29,My order has not arrived by the promised date,Normal,Web form,General Support,12.79,24,No,Yes
+TKT-00510,2025-11-10 17:17:00,2025-11-12 10:15:19,I cannot access my account after changing email,Normal,Phone,Account Support,40.97,24,Yes,No
+TKT-00511,2025-07-19 16:23:00,2025-07-21 00:56:45,The page keeps freezing during checkout,Normal,Chat,Technical Support,32.56,24,Yes,Yes
+TKT-00512,2025-11-12 18:43:00,2025-11-13 19:39:28,Please explain an unexpected charge on my invoice,Low,Chat,Billing Support,24.94,48,No,No
+TKT-00513,2025-09-08 06:26:00,2025-09-08 14:34:23,The verification code never arrives,Normal,Web form,Account Support,8.14,24,No,No
+TKT-00514,2025-10-15 02:01:00,2025-10-16 02:55:53,Is this feature available on mobile?,Normal,Email,General Support,24.91,24,Yes,No
+TKT-00515,2025-09-02 20:41:00,2025-09-03 13:46:54,Does this plan include team access?,Normal,Email,General Support,17.1,24,No,No
+TKT-00516,2025-11-30 17:51:00,2025-12-01 01:22:35,Does this plan include team access?,High,Email,General Support,7.53,12,No,Yes
+TKT-00517,2025-10-27 04:40:00,2025-10-27 18:08:30,I was charged twice for my subscription,High,Email,Billing Support,13.48,12,Yes,No
+TKT-00518,2025-06-20 02:23:00,2025-06-20 07:35:08,the verification code never arrives,High,Email,Account Support,5.2,12,No,No
+TKT-00519,2025-02-03 22:40:00,2025-02-05 15:45:28,Please help: i need to update the payment method,Low,Web form,Billing Support,41.09,48,No,No
+TKT-00520,2025-12-07 05:11:00,2025-12-07 07:15:09,I cannot reset my password,High,Chat,Account Support,2.07,12,No,No
+TKT-00521,2025-05-09 06:33:00,2025-05-09 20:36:06,The mobile app crashes when I open it,Urgent,Chat,Technical Support,14.05,4,Yes,No
+TKT-00522,2025-08-03 09:45:00,2025-08-03 22:54:36,I was billed after cancelling,Low,Phone,Billing Support,13.16,48,No,No
+TKT-00523,2025-06-02 01:53:00,2025-06-02 18:41:20,The page keeps freezing during checkout,Normal,Chat,Technical Support,16.81,24,No,Yes
+TKT-00524,2025-03-16 23:52:00,2025-03-17 21:23:46,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,21.53,24,No,No
+TKT-00525,2025-10-10 06:51:00,2025-10-10 11:01:23,does this plan include team access?,Low,Email,General Support,4.17,48,No,No
+TKT-00526,2025-11-11 02:50:00,2025-11-11 08:06:33,I cannot access my account after changing email,Normal,Email,Account Support,5.28,24,No,No
+TKT-00527,2025-06-06 17:16:00,2025-06-08 11:58:57,The website shows an error when I submit the form,Normal,Chat,Technical Support,42.72,24,Yes,No
+TKT-00528,2025-02-23 20:58:00,2025-02-26 00:59:23,"Hi, the package arrived damaged",Low,Email,General Support,52.02,48,Yes,No
+TKT-00529,2025-08-21 01:58:00,2025-08-21 23:01:47,My refund has not arrived yet,Normal,Email,Billing Support,21.06,24,No,No
+TKT-00530,2025-06-28 06:08:00,2025-07-01 01:24:40,The package arrived damaged,Normal,Email,General Support,67.28,24,Yes,No
+TKT-00531,2025-12-27 11:35:00,2025-12-28 01:49:42,The package arrived damaged,High,Chat,General Support,14.25,12,Yes,Yes
+TKT-00532,2025-05-04 07:10:00,2025-05-05 10:53:21,My order has not arrived by the promised date,Normal,Web form,General Support,27.72,24,Yes,No
+TKT-00533,2025-05-30 20:05:00,2025-06-01 04:30:22,The mobile app crashes when I open it,Normal,Web form,Technical Support,32.42,24,Yes,No
+TKT-00534,2025-12-13 07:19:00,2025-12-13 10:10:28,Is this feature available on mobile?,Normal,Email,General Support,2.86,24,No,No
+TKT-00535,2025-05-29 23:32:00,2025-05-31 04:01:47,My account is locked after several login attempts,Low,Chat,Account Support,28.5,48,No,No
+TKT-00536,2025-03-15 07:05:00,2025-03-16 23:23:38,"Hello, the mobile app crashes when i open it",Low,Email,Technical Support,40.31,48,No,No
+TKT-00537,2025-10-10 17:58:00,2025-10-12 00:33:03,Tracking says delivered but I did not receive it,High,Email,General Support,30.58,12,Yes,Yes
+TKT-00538,2025-11-07 23:06:00,2025-11-08 05:24:28,How can I change my notification settings?,Normal,Email,General Support,6.31,24,No,No
+TKT-00539,2025-03-18 01:09:00,2025-03-18 06:51:23,I cannot reset my password,Normal,Email,Account Support,5.71,24,No,No
+TKT-00540,2025-05-02 02:12:00,2025-05-02 07:12:59,Is this feature available on mobile?,Normal,Email,General Support,5.02,24,No,No
+TKT-00541,2025-07-25 21:46:00,2025-07-26 12:53:01,I was charged twice for my subscription,Normal,Web form,Billing Support,15.12,24,No,No
+TKT-00542,2025-02-02 20:33:00,2025-02-03 12:40:00,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,16.12,24,No,No
+TKT-00543,2025-02-09 16:45:00,2025-02-09 23:55:25,I want to stop the renewal,Normal,Web form,Billing Support,7.17,24,No,No
+TKT-00544,2025-04-01 13:26:00,2025-04-02 17:39:29,I cannot access my account after changing email,Low,Chat,Account Support,28.22,48,No,No
+TKT-00545,2025-10-20 15:12:00,2025-10-22 09:46:21,"Hi, can you update the delivery address?",High,Email,General Support,42.57,12,Yes,No
+TKT-00546,2025-05-14 21:00:00,2025-05-15 02:33:04,Where can I find the setup guide?,Normal,Email,General Support,5.55,24,No,No
+TKT-00547,2025-03-25 02:21:00,2025-03-25 21:06:01,I cannot reset my password,Normal,Email,Account Support,18.75,24,No,No
+TKT-00548,2025-11-21 00:46:00,2025-11-22 03:39:45,The mobile app crashes when I open it,Low,Chat,Technical Support,26.9,48,No,Yes
+TKT-00549,2025-09-29 16:23:00,2025-09-30 03:26:35,"Hi, is this feature available on mobile?",High,Chat,General Support,11.06,12,No,No
+TKT-00550,2025-03-17 15:55:00,2025-03-17 22:01:39,I cannot access my account after changing email,High,Web form,Account Support,6.11,12,No,Yes
+TKT-00551,2025-01-09 00:38:00,2025-01-10 02:48:43,"Hello, please explain an unexpected charge on my invoice",Normal,Web form,Billing Support,26.18,24,Yes,No
+TKT-00552,2025-09-08 12:49:00,2025-09-09 13:51:45,I need to update the payment method,Normal,Chat,Billing Support,25.05,24,Yes,No
+TKT-00553,2025-06-30 02:52:00,2025-06-30 13:16:06,I want to stop the renewal,Normal,Chat,Billing Support,10.4,24,No,No
+TKT-00554,2025-07-09 06:51:00,2025-07-09 20:46:28,I need to update the payment method,Low,Chat,Billing Support,13.92,48,No,No
+TKT-00555,2025-04-26 14:07:00,2025-04-27 22:39:35,Please help: can you update the delivery address?,Low,Email,General Support,32.54,48,No,No
+TKT-00556,2025-11-19 00:24:00,2025-11-19 09:29:32,the page keeps freezing during checkout,High,Phone,Technical Support,9.09,12,No,No
+TKT-00557,2025-04-30 08:00:00,2025-05-01 06:21:13,I cannot upload a file,Normal,Email,Technical Support,22.35,24,No,Yes
+TKT-00558,2025-08-13 20:09:00,2025-08-14 14:16:29,My order has not arrived by the promised date,Normal,Email,General Support,18.12,24,No,No
+TKT-00559,2025-04-29 05:05:00,2025-04-30 10:45:17,I was charged twice for my subscription,Normal,Email,Billing Support,29.67,24,Yes,No
+TKT-00560,2025-12-16 13:20:00,2025-12-16 14:45:44,Does this plan include team access?,Normal,Chat,General Support,1.43,24,No,No
+TKT-00561,2025-03-09 09:19:00,2025-03-10 01:23:25,The website shows an error when I submit the form,High,Chat,Technical Support,16.07,12,Yes,No
+TKT-00562,2025-12-29 21:54:00,2025-12-30 14:24:21,The verification code never arrives,High,Web form,Account Support,16.51,12,Yes,No
+TKT-00563,2025-02-19 10:22:00,2025-02-19 18:46:10,The website shows an error when I submit the form,Low,Email,Technical Support,8.4,48,No,No
+TKT-00564,2025-08-08 09:44:00,2025-08-08 21:22:11,Please help: my refund has not arrived yet,Normal,Phone,Billing Support,11.64,24,No,No
+TKT-00565,2025-04-25 18:47:00,2025-04-26 00:07:45,Is this feature available on mobile?,Normal,Web form,General Support,5.35,24,No,Yes
+TKT-00566,2025-02-09 18:55:00,2025-02-10 17:29:04,The package arrived damaged,Urgent,Email,General Support,22.57,4,Yes,No
+TKT-00567,2025-03-27 07:53:00,2025-03-27 15:29:07,I need to update the payment method,High,Web form,Billing Support,7.6,12,No,No
+TKT-00568,2025-11-20 12:53:00,2025-11-20 22:04:25,My refund has not arrived yet,Low,Web form,Billing Support,9.19,48,No,No
+TKT-00569,2025-10-16 12:46:00,2025-10-16 17:33:51,Does this plan include team access?,Normal,Email,General Support,4.8,24,No,No
+TKT-00570,2025-02-23 07:31:00,2025-02-25 11:21:30,Can you update the delivery address?,Normal,Phone,General Support,51.84,24,Yes,Yes
+TKT-00571,2025-10-29 03:31:00,2025-10-31 01:47:33,Please explain an unexpected charge on my invoice,Low,Chat,Billing Support,46.28,48,No,No
+TKT-00572,2025-08-22 00:56:00,2025-08-22 08:09:33,My refund has not arrived yet,High,Web form,Billing Support,7.23,12,No,Yes
+TKT-00573,2025-08-21 00:04:00,2025-08-21 06:52:54,Please explain an unexpected charge on my invoice,Urgent,Chat,Billing Support,6.82,4,Yes,No
+TKT-00574,2025-12-02 00:39:00,2025-12-02 08:18:08,Please explain an unexpected charge on my invoice,High,Email,Billing Support,7.65,12,No,No
+TKT-00575,2025-12-09 00:33:00,2025-12-09 05:07:44,I cannot access my account after changing email,Normal,Email,Account Support,4.58,24,No,No
+TKT-00576,2025-03-18 05:47:00,2025-03-21 00:33:48,My order has not arrived by the promised date,Normal,Chat,General Support,66.78,24,Yes,No
+TKT-00577,2025-03-29 08:57:00,2025-03-30 01:15:57,My refund has not arrived yet,High,Chat,Billing Support,16.32,12,Yes,No
+TKT-00578,2025-09-20 01:17:00,2025-09-21 10:05:10,Does this plan include team access?,Normal,Chat,General Support,32.8,24,Yes,No
+TKT-00579,2025-08-28 16:18:00,2025-08-28 23:55:19,My order has not arrived by the promised date,Normal,Chat,General Support,7.62,24,No,No
+TKT-00580,2025-09-30 14:29:00,2025-10-01 01:59:18,The page keeps freezing during checkout,Normal,Chat,Technical Support,11.51,24,No,No
+TKT-00581,2025-06-16 06:44:00,2025-06-16 15:34:05,Please explain an unexpected charge on my invoice,High,Email,Billing Support,8.83,12,No,Yes
+TKT-00582,2025-07-27 17:07:00,2025-07-28 08:47:30,Does this plan include team access?,Normal,Chat,General Support,15.68,24,No,No
+TKT-00583,2025-06-04 14:18:00,2025-06-05 14:32:59,The mobile app crashes when I open it,Normal,Email,Technical Support,24.25,24,Yes,Yes
+TKT-00584,2025-03-29 15:43:00,2025-04-01 09:36:33,"Hello, i cannot upload a file",Normal,Web form,Technical Support,65.89,24,Yes,No
+TKT-00585,2025-04-12 13:15:00,2025-04-12 14:36:15,Can you update the delivery address?,High,Email,General Support,1.35,12,No,No
+TKT-00586,2025-06-17 12:07:00,2025-06-18 10:59:54,The package arrived damaged,Normal,Email,General Support,22.88,24,No,No
+TKT-00587,2025-06-29 09:19:00,2025-06-30 09:27:38,The website shows an error when I submit the form,Normal,Email,Technical Support,24.14,24,Yes,Yes
+TKT-00588,2025-07-08 05:27:00,2025-07-08 15:46:48,"Hi, my order has not arrived by the promised date",Low,Chat,General Support,10.33,48,No,No
+TKT-00589,2025-08-03 22:49:00,2025-08-05 00:58:22,The mobile app crashes when I open it,Urgent,Chat,Technical Support,26.16,4,Yes,No
+TKT-00590,2025-12-08 04:37:00,2025-12-08 22:24:31,The verification code never arrives,Normal,Web form,Account Support,17.79,24,No,No
+TKT-00591,2025-07-08 10:15:00,2025-07-09 07:39:39,I cannot upload a file,Normal,Phone,Technical Support,21.41,24,No,No
+TKT-00592,2025-01-26 17:43:00,2025-01-28 05:20:42,tracking says delivered but i did not receive it,Low,Email,General Support,35.63,48,No,No
+TKT-00593,2025-07-14 09:34:00,2025-07-15 00:57:00,I cannot access my account after changing email,Low,Phone,Account Support,15.38,48,No,No
+TKT-00594,2025-08-14 09:39:00,2025-08-15 00:40:38,I need to update the payment method,Normal,Chat,Billing Support,15.03,24,No,No
+TKT-00595,2025-06-21 16:46:00,2025-06-22 02:16:37,I cannot access my account after changing email,Normal,Chat,Account Support,9.51,24,No,Yes
+TKT-00596,2025-08-04 14:56:00,2025-08-05 14:01:26,My order has not arrived by the promised date,Low,Web form,General Support,23.09,48,No,No
+TKT-00597,2025-04-12 05:25:00,2025-04-12 16:03:23,please explain an unexpected charge on my invoice,Normal,Web form,Billing Support,10.64,24,No,No
+TKT-00598,2025-02-25 20:10:00,2025-02-26 02:30:35,How can I change my notification settings?,High,Email,General Support,6.34,12,No,No
+TKT-00599,2025-05-01 10:35:00,2025-05-02 03:58:20,"Hi, i cannot access my account after changing email",High,Chat,Account Support,17.39,12,Yes,No
+TKT-00600,2025-02-26 00:30:00,2025-02-27 10:23:59,The website shows an error when I submit the form,High,Chat,Technical Support,33.9,12,Yes,No
+TKT-00601,2025-04-06 01:51:00,2025-04-07 02:40:30,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,24.83,24,Yes,Yes
+TKT-00602,2025-11-15 23:07:00,2025-11-16 08:38:21,"Hi, is this feature available on mobile?",Normal,Web form,General Support,9.52,24,No,No
+TKT-00603,2025-02-05 00:01:00,2025-02-07 16:38:38,The page keeps freezing during checkout,Normal,Email,Technical Support,64.63,24,Yes,No
+TKT-00604,2025-08-21 22:33:00,2025-08-22 17:10:10,Where can I find the setup guide?,Low,Web form,General Support,18.62,48,No,No
+TKT-00605,2025-04-30 16:15:00,2025-05-01 15:44:40,my refund has not arrived yet,Normal,Email,Billing Support,23.49,24,No,No
+TKT-00606,2025-04-23 17:48:00,2025-04-23 20:42:46,My account is locked after several login attempts,High,Chat,Account Support,2.91,12,No,No
+TKT-00607,2025-01-22 20:50:00,2025-01-23 09:54:27,The package arrived damaged,Normal,Email,General Support,13.07,24,No,No
+TKT-00608,2025-12-26 20:58:00,2025-12-27 02:02:49,Does this plan include team access?,High,Email,General Support,5.08,12,No,No
+TKT-00609,2025-11-22 22:13:00,2025-11-23 02:03:22,My account is locked after several login attempts,Low,Chat,Account Support,3.84,48,No,No
+TKT-00610,2025-07-02 00:01:00,2025-07-02 10:40:28,i need to update the payment method,Low,Email,Billing Support,10.66,48,No,No
+TKT-00611,2025-03-12 00:58:00,2025-03-13 03:35:16,My account is locked after several login attempts,Normal,Chat,Account Support,26.62,24,Yes,No
+TKT-00612,2025-04-22 22:08:00,2025-04-23 02:44:06,I need to update the payment method,High,Email,Billing Support,4.6,12,No,No
+TKT-00613,2025-08-30 18:42:00,2025-08-30 23:55:13,i cannot access my account after changing email,Low,Email,Account Support,5.22,48,No,No
+TKT-00614,2025-01-02 04:46:00,2025-01-02 07:59:32,Can you update the delivery address?,Urgent,Phone,General Support,3.23,4,No,No
+TKT-00615,2025-11-24 07:24:00,2025-11-24 15:35:25,The verification code never arrives,High,Chat,Account Support,8.19,12,No,No
+TKT-00616,2025-01-29 14:27:00,2025-02-01 14:25:14,"Hi, the package arrived damaged",Normal,Chat,General Support,71.97,24,Yes,No
+TKT-00617,2025-05-02 17:38:00,2025-05-03 02:34:27,The page keeps freezing during checkout,Normal,Chat,Technical Support,8.94,24,No,No
+TKT-00618,2025-12-05 03:27:00,2025-12-05 16:35:12,my refund has not arrived yet,Low,Chat,Billing Support,13.14,48,No,No
+TKT-00619,2025-10-01 01:12:00,2025-10-01 14:05:55,I was charged twice for my subscription,Normal,Email,Billing Support,12.9,24,No,No
+TKT-00620,2025-05-18 08:29:00,2025-05-20 21:59:46,Tracking says delivered but I did not receive it,Normal,Chat,General Support,61.51,24,Yes,No
+TKT-00621,2025-09-04 15:30:00,2025-09-04 18:10:05,"Hello, my refund has not arrived yet",High,Email,Billing Support,2.67,12,No,No
+TKT-00622,2025-05-27 02:12:00,2025-05-27 09:17:51,The package arrived damaged,High,Web form,General Support,7.1,12,No,No
+TKT-00623,2025-01-03 21:19:00,2025-01-04 23:13:54,The package arrived damaged,Normal,Chat,General Support,25.92,24,Yes,No
+TKT-00624,2025-04-19 10:53:00,2025-04-19 20:50:50,I need to update the payment method,Normal,Email,Billing Support,9.96,24,No,No
+TKT-00625,2025-02-16 15:02:00,2025-02-18 18:09:22,i cannot access my account after changing email,Normal,Chat,Account Support,51.12,24,Yes,No
+TKT-00626,2025-07-17 01:07:00,2025-07-17 06:32:22,My account is locked after several login attempts,Normal,Chat,Account Support,5.42,24,No,No
+TKT-00627,2025-06-24 07:22:00,2025-06-24 10:20:56,I cannot access my account after changing email,High,Phone,Account Support,2.98,12,No,No
+TKT-00628,2025-12-15 18:24:00,2025-12-15 22:16:33,How can I change my notification settings?,Normal,Email,General Support,3.88,24,No,No
+TKT-00629,2025-01-09 07:23:00,2025-01-09 09:29:53,Where can I find the setup guide?,Normal,Chat,General Support,2.11,24,No,No
+TKT-00630,2025-06-26 04:28:00,2025-06-26 20:39:23,Please help: the website shows an error when i submit the form,High,Web form,Technical Support,16.19,12,Yes,Yes
+TKT-00631,2025-08-13 10:09:00,2025-08-13 14:11:21,how can i change my notification settings?,Low,Email,General Support,4.04,48,No,No
+TKT-00632,2025-01-20 03:25:00,2025-01-20 09:19:27,I want to stop the renewal,Normal,Email,Billing Support,5.91,24,No,No
+TKT-00633,2025-09-27 02:14:00,2025-09-28 20:11:32,Tracking says delivered but I did not receive it,Normal,Email,General Support,41.96,24,Yes,No
+TKT-00634,2025-07-03 12:17:00,2025-07-03 16:01:47,"Hi, i cannot reset my password",Low,Email,Account Support,3.75,48,No,No
+TKT-00635,2025-09-08 23:17:00,2025-09-09 22:30:13,I need to update the payment method,Normal,Phone,Billing Support,23.22,24,No,No
+TKT-00636,2025-12-24 15:50:00,2025-12-25 09:32:06,I want to stop the renewal,Low,Email,Billing Support,17.7,48,No,No
+TKT-00637,2025-04-03 22:22:00,2025-04-05 21:18:44,My order has not arrived by the promised date,Low,Chat,General Support,46.95,48,No,No
+TKT-00638,2025-02-12 10:52:00,2025-02-14 17:33:38,The mobile app crashes when I open it,Normal,Chat,Technical Support,54.69,24,Yes,No
+TKT-00639,2025-01-18 05:00:00,2025-01-20 16:08:52,Please help: the page keeps freezing during checkout,High,Email,Technical Support,59.15,12,Yes,No
+TKT-00640,2025-08-12 21:40:00,2025-08-13 06:27:40,I want to stop the renewal,High,Email,Billing Support,8.79,12,No,No
+TKT-00641,2025-05-01 16:07:00,2025-05-02 04:49:56,Please explain an unexpected charge on my invoice,High,Web form,Billing Support,12.72,12,Yes,No
+TKT-00642,2025-07-27 19:53:00,2025-07-29 19:32:34,Can you update the delivery address?,Normal,Email,General Support,47.66,24,Yes,No
+TKT-00643,2025-07-17 22:28:00,2025-07-18 20:24:18,I was charged twice for my subscription,Low,Email,Billing Support,21.94,48,No,Yes
+TKT-00644,2025-04-04 03:56:00,2025-04-04 14:11:21,I cannot reset my password,Normal,Email,Account Support,10.26,24,No,No
+TKT-00645,2025-07-02 16:57:00,2025-07-02 23:18:33,"Hello, how do i close my account?",High,Email,Billing Support,6.36,12,No,No
+TKT-00646,2025-07-21 19:23:00,2025-07-23 04:08:17,My order has not arrived by the promised date,High,Phone,General Support,32.75,12,Yes,No
+TKT-00647,2025-03-01 09:41:00,2025-03-01 18:15:53,I cannot access my account after changing email,Low,Web form,Account Support,8.58,48,No,No
+TKT-00648,2025-05-21 17:06:00,2025-05-25 05:58:59,the package arrived damaged,High,Chat,General Support,84.88,12,Yes,No
+TKT-00649,2025-01-05 05:51:00,2025-01-06 08:39:53,"Hi, please explain an unexpected charge on my invoice",Normal,Email,Billing Support,26.81,24,Yes,No
+TKT-00650,2025-10-23 00:50:00,2025-10-23 15:26:13,I cannot upload a file,High,Web form,Technical Support,14.6,12,Yes,No
+TKT-00651,2025-06-01 02:29:00,2025-06-01 10:51:49,"Hi, tracking says delivered but i did not receive it",High,Email,General Support,8.38,12,No,No
+TKT-00652,2025-05-07 17:55:00,2025-05-10 19:43:13,tracking says delivered but i did not receive it,Normal,Chat,General Support,73.8,24,Yes,Yes
+TKT-00653,2025-12-26 15:54:00,2025-12-28 19:20:02,"Hi, can you update the delivery address?",Normal,Phone,General Support,51.43,24,Yes,No
+TKT-00654,2025-08-10 07:19:00,2025-08-12 22:53:54,I cannot upload a file,Normal,Chat,Technical Support,63.58,24,Yes,No
+TKT-00655,2025-12-22 04:12:00,2025-12-22 11:14:15,Does this plan include team access?,Normal,Web form,General Support,7.04,24,No,No
+TKT-00656,2025-08-30 20:33:00,2025-08-31 00:54:23,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,4.36,24,No,Yes
+TKT-00657,2025-04-17 11:31:00,2025-04-19 17:45:36,My order has not arrived by the promised date,Normal,Phone,General Support,54.24,24,Yes,No
+TKT-00658,2025-06-21 04:02:00,2025-06-22 15:27:06,I cannot upload a file,High,Web form,Technical Support,35.42,12,Yes,Yes
+TKT-00659,2025-04-14 06:53:00,2025-04-16 04:56:57,I was charged twice for my subscription,Normal,Email,Billing Support,46.07,24,Yes,Yes
+TKT-00660,2025-04-16 20:16:00,2025-04-18 04:33:47,Tracking says delivered but I did not receive it,Normal,Email,General Support,32.3,24,Yes,No
+TKT-00661,2025-02-04 18:20:00,2025-02-06 02:29:30,The mobile app crashes when I open it,High,Email,Technical Support,32.16,12,Yes,No
+TKT-00662,2025-04-07 13:24:00,2025-04-09 05:15:27,My refund has not arrived yet,Normal,Chat,Billing Support,39.86,24,Yes,No
+TKT-00663,2025-07-02 19:43:00,2025-07-04 19:51:10,The mobile app crashes when I open it,Normal,Email,Technical Support,48.14,24,Yes,No
+TKT-00664,2025-02-24 18:37:00,2025-02-26 05:51:12,I was charged twice for my subscription,Low,Email,Billing Support,35.24,48,No,No
+TKT-00665,2025-10-01 06:45:00,2025-10-01 21:44:47,how can i change my notification settings?,High,Web form,General Support,15.0,12,Yes,No
+TKT-00666,2025-11-14 10:01:00,2025-11-15 16:20:51,Please help: i cannot reset my password,Low,Web form,Account Support,30.33,48,No,No
+TKT-00667,2025-04-28 19:31:00,2025-04-29 20:11:31,"Hello, does this plan include team access?",Low,Web form,General Support,24.68,48,No,No
+TKT-00668,2025-08-04 09:30:00,2025-08-06 08:41:53,my refund has not arrived yet,High,Phone,Billing Support,47.2,12,Yes,No
+TKT-00669,2025-06-29 14:05:00,2025-06-29 18:55:29,The verification code never arrives,Normal,Web form,Account Support,4.84,24,No,No
+TKT-00670,2025-06-23 17:44:00,2025-06-24 08:46:41,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,15.04,24,No,No
+TKT-00671,2025-11-03 09:27:00,2025-11-03 22:36:31,Please help: the website shows an error when i submit the form,Normal,Chat,Technical Support,13.16,24,No,No
+TKT-00672,2025-08-07 09:35:00,2025-08-08 12:39:17,The package arrived damaged,Normal,Email,General Support,27.07,24,Yes,No
+TKT-00673,2025-10-03 16:50:00,2025-10-04 06:43:27,Please help: i was charged twice for my subscription,Normal,Email,Billing Support,13.89,24,No,No
+TKT-00674,2025-06-04 10:30:00,2025-06-06 09:11:20,Tracking says delivered but I did not receive it,Low,Email,General Support,46.69,48,No,No
+TKT-00675,2025-06-18 08:56:00,2025-06-23 02:12:51,The package arrived damaged,Urgent,Email,General Support,113.28,4,Yes,No
+TKT-00676,2025-05-06 15:08:00,2025-05-06 18:53:10,My account is locked after several login attempts,Normal,Chat,Account Support,3.75,24,No,No
+TKT-00677,2025-12-26 02:57:00,2025-12-26 13:59:13,I need to update the payment method,High,Email,Billing Support,11.04,12,No,No
+TKT-00678,2025-08-22 13:17:00,2025-08-23 10:22:13,My order has not arrived by the promised date,High,Phone,General Support,21.09,12,Yes,No
+TKT-00679,2025-05-15 07:58:00,2025-05-17 03:19:16,I cannot reset my password,Normal,Web form,Account Support,43.35,24,Yes,No
+TKT-00680,2025-04-17 04:17:00,2025-04-19 09:06:04,My refund has not arrived yet,Normal,Email,Billing Support,52.82,24,Yes,No
+TKT-00681,2025-05-20 08:09:00,2025-05-21 03:00:19,"Hello, how do i close my account?",Normal,Chat,Billing Support,18.86,24,No,No
+TKT-00682,2025-07-13 07:58:00,2025-07-13 17:37:18,My account is locked after several login attempts,Urgent,Phone,Account Support,9.66,4,Yes,No
+TKT-00683,2025-09-25 13:40:00,2025-09-25 20:53:09,The verification code never arrives,Urgent,Web form,Account Support,7.22,4,Yes,No
+TKT-00684,2025-01-02 00:56:00,2025-01-02 10:02:28,I was charged twice for my subscription,High,Email,Billing Support,9.11,12,No,No
+TKT-00685,2025-01-09 23:44:00,2025-01-10 23:52:32,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,24.14,24,Yes,No
+TKT-00686,2025-09-01 01:56:00,2025-09-01 20:47:54,The verification code never arrives,Normal,Chat,Account Support,18.87,24,No,Yes
+TKT-00687,2025-11-09 04:29:00,2025-11-10 03:49:31,The page keeps freezing during checkout,High,Web form,Technical Support,23.34,12,Yes,No
+TKT-00688,2025-09-28 20:25:00,2025-09-29 12:19:07,I cannot reset my password,Normal,Phone,Account Support,15.9,24,No,No
+TKT-00689,2025-10-29 03:32:00,2025-11-01 14:27:52,The page keeps freezing during checkout,Normal,Web form,Technical Support,82.93,24,Yes,No
+TKT-00690,2025-05-26 22:36:00,2025-05-30 22:07:40,I need to update the payment method,Low,Web form,Billing Support,95.53,48,Yes,Yes
+TKT-00691,2025-08-01 11:51:00,2025-08-02 05:33:44,Tracking says delivered but I did not receive it,Normal,Chat,General Support,17.71,24,No,Yes
+TKT-00692,2025-10-29 19:20:00,2025-10-31 19:23:32,The package arrived damaged,Low,Email,General Support,48.06,48,Yes,Yes
+TKT-00693,2025-07-18 22:00:00,2025-07-19 19:41:15,My order has not arrived by the promised date,Normal,Chat,General Support,21.69,24,No,No
+TKT-00694,2025-10-17 10:42:00,2025-10-17 14:40:59,I was charged twice for my subscription,High,Email,Billing Support,3.98,12,No,No
+TKT-00695,2025-07-08 02:37:00,2025-07-08 20:00:36,tracking says delivered but i did not receive it,Low,Email,General Support,17.39,48,No,No
+TKT-00696,2025-09-14 12:09:00,2025-09-15 00:18:51,My refund has not arrived yet,High,Web form,Billing Support,12.16,12,Yes,No
+TKT-00697,2025-07-31 15:14:00,2025-08-01 09:28:05,I cannot reset my password,Normal,Chat,Account Support,18.23,24,No,No
+TKT-00698,2025-02-07 18:13:00,2025-02-08 08:00:09,"Hello, is this feature available on mobile?",Normal,Email,General Support,13.79,24,No,No
+TKT-00699,2025-08-08 03:16:00,2025-08-10 10:46:55,My order has not arrived by the promised date,Low,Email,General Support,55.52,48,Yes,No
+TKT-00700,2025-07-19 02:58:00,2025-07-20 04:48:35,"Hi, my refund has not arrived yet",Low,Chat,Billing Support,25.84,48,No,No
+TKT-00701,2025-09-21 13:39:00,2025-09-21 19:57:42,the mobile app crashes when i open it,Normal,Email,Technical Support,6.31,24,No,No
+TKT-00702,2025-05-28 03:55:00,2025-05-29 03:44:06,My account is locked after several login attempts,High,Phone,Account Support,23.82,12,Yes,No
+TKT-00703,2025-01-01 06:25:00,2025-01-01 17:48:03,Please help: i cannot access my account after changing email,High,Email,Account Support,11.38,12,No,No
+TKT-00704,2025-02-09 13:27:00,2025-02-10 06:52:43,I cannot upload a file,Urgent,Chat,Technical Support,17.43,4,Yes,No
+TKT-00705,2025-10-12 00:04:00,2025-10-13 04:50:27,"Hello, tracking says delivered but i did not receive it",Normal,Phone,General Support,28.77,24,Yes,No
+TKT-00706,2025-10-28 00:26:00,2025-10-28 11:22:36,I was billed after cancelling,Low,Email,Billing Support,10.94,48,No,No
+TKT-00707,2025-08-23 21:01:00,2025-08-24 18:36:06,My order has not arrived by the promised date,Normal,Email,General Support,21.59,24,No,No
+TKT-00708,2025-09-22 07:33:00,2025-09-22 14:05:58,Please explain an unexpected charge on my invoice,Normal,Phone,Billing Support,6.55,24,No,Yes
+TKT-00709,2025-05-30 15:25:00,2025-06-01 08:16:01,The package arrived damaged,Low,Chat,General Support,40.85,48,No,No
+TKT-00710,2025-11-19 21:52:00,2025-11-20 23:26:46,I want to stop the renewal,Low,Email,Billing Support,25.58,48,No,No
+TKT-00711,2025-09-18 09:32:00,2025-09-18 17:39:51,Tracking says delivered but I did not receive it,Urgent,Email,General Support,8.13,4,Yes,No
+TKT-00712,2025-03-17 05:10:00,2025-03-17 18:22:31,Can you update the delivery address?,Normal,Email,General Support,13.21,24,No,No
+TKT-00713,2025-11-22 07:45:00,2025-11-22 15:54:42,My account is locked after several login attempts,Normal,Chat,Account Support,8.16,24,No,No
+TKT-00714,2025-03-16 09:42:00,2025-03-16 14:55:52,My account is locked after several login attempts,Low,Phone,Account Support,5.23,48,No,No
+TKT-00715,2025-02-09 10:54:00,2025-02-10 04:03:27,I need to update the payment method,High,Phone,Billing Support,17.16,12,Yes,No
+TKT-00716,2025-08-13 21:24:00,2025-08-14 00:31:46,How can I change my notification settings?,High,Web form,General Support,3.13,12,No,No
+TKT-00717,2025-02-01 03:37:00,2025-02-02 05:22:15,I need to update the payment method,Normal,Email,Billing Support,25.75,24,Yes,No
+TKT-00718,2025-07-25 08:30:00,2025-07-27 06:44:24,"Hi, tracking says delivered but i did not receive it",Low,Web form,General Support,46.24,48,No,No
+TKT-00719,2025-08-08 17:32:00,2025-08-11 20:06:43,"Hi, the package arrived damaged",Low,Email,General Support,74.58,48,Yes,No
+TKT-00720,2025-07-07 12:01:00,2025-07-07 15:24:20,Please cancel my subscription,High,Email,Billing Support,3.39,12,No,No
+TKT-00721,2025-03-08 00:31:00,2025-03-08 21:11:55,the package arrived damaged,Low,Phone,General Support,20.68,48,No,Yes
+TKT-00722,2025-01-16 03:24:00,2025-01-17 05:17:57,I cannot upload a file,Normal,Phone,Technical Support,25.9,24,Yes,No
+TKT-00723,2025-11-10 05:21:00,2025-11-11 06:00:40,I want to stop the renewal,High,Email,Billing Support,24.66,12,Yes,No
+TKT-00724,2025-01-19 16:52:00,2025-01-21 19:30:46,The website shows an error when I submit the form,Normal,Web form,Technical Support,50.65,24,Yes,No
+TKT-00725,2025-10-20 11:00:00,2025-10-20 22:54:46,how do i close my account?,High,Phone,Billing Support,11.91,12,No,No
+TKT-00726,2025-03-04 11:31:00,2025-03-05 10:04:20,"Hi, i need to update the payment method",Normal,Web form,Billing Support,22.56,24,No,Yes
+TKT-00727,2025-08-02 14:59:00,2025-08-03 09:51:52,I was charged twice for my subscription,Normal,Email,Billing Support,18.88,24,No,No
+TKT-00728,2025-05-20 02:10:00,2025-05-21 08:32:54,My order has not arrived by the promised date,Normal,Email,General Support,30.38,24,Yes,No
+TKT-00729,2025-04-28 17:27:00,2025-04-30 03:55:04,Please help: the verification code never arrives,Low,Web form,Account Support,34.47,48,No,No
+TKT-00730,2025-06-19 17:00:00,2025-06-21 07:43:53,The page keeps freezing during checkout,Low,Chat,Technical Support,38.73,48,No,Yes
+TKT-00731,2025-01-09 01:16:00,2025-01-09 07:06:47,I need to update the payment method,Normal,Phone,Billing Support,5.85,24,No,No
+TKT-00732,2025-11-06 01:24:00,2025-11-07 19:10:58,"Hello, i cannot upload a file",Normal,Chat,Technical Support,41.78,24,Yes,No
+TKT-00733,2025-03-19 23:43:00,2025-03-20 02:50:27,Where can I find the setup guide?,High,Email,General Support,3.12,12,No,No
+TKT-00734,2025-07-21 17:30:00,2025-07-22 11:57:22,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,18.46,24,No,No
+TKT-00735,2025-04-23 16:03:00,2025-04-24 01:18:21,I cannot upload a file,High,Email,Technical Support,9.26,12,No,No
+TKT-00736,2025-04-15 04:15:00,2025-04-15 13:38:05,I was charged twice for my subscription,High,Chat,Billing Support,9.38,12,No,No
+TKT-00737,2025-06-26 15:54:00,2025-06-28 03:11:05,How do I close my account?,Normal,Email,Billing Support,35.28,24,Yes,No
+TKT-00738,2025-07-12 21:59:00,2025-07-18 00:06:14,The page keeps freezing during checkout,Low,Chat,Technical Support,122.12,48,Yes,Yes
+TKT-00739,2025-12-07 07:51:00,2025-12-08 03:15:20,Where can I find the setup guide?,Normal,Chat,General Support,19.41,24,No,No
+TKT-00740,2025-08-14 09:16:00,2025-08-15 18:51:46,The page keeps freezing during checkout,Normal,Email,Technical Support,33.6,24,Yes,Yes
+TKT-00741,2025-03-13 23:30:00,2025-03-14 23:34:40,The mobile app crashes when I open it,Normal,Email,Technical Support,24.08,24,Yes,No
+TKT-00742,2025-03-06 18:29:00,2025-03-07 20:18:59,Can you update the delivery address?,High,Web form,General Support,25.83,12,Yes,No
+TKT-00743,2025-06-27 03:47:00,2025-06-28 07:55:46,I was charged twice for my subscription,Normal,Email,Billing Support,28.15,24,Yes,No
+TKT-00744,2025-04-26 04:40:00,2025-04-26 11:52:00,i cannot access my account after changing email,Low,Email,Account Support,7.2,48,No,No
+TKT-00745,2025-01-11 13:23:00,2025-01-11 23:57:51,I cannot reset my password,Normal,Email,Account Support,10.58,24,No,No
+TKT-00746,2025-07-20 00:53:00,2025-07-24 22:44:54,The website shows an error when I submit the form,Normal,Chat,Technical Support,117.87,24,Yes,Yes
+TKT-00747,2025-05-03 15:02:00,2025-05-04 01:41:54,Tracking says delivered but I did not receive it,Normal,Email,General Support,10.67,24,No,Yes
+TKT-00748,2025-07-02 14:15:00,2025-07-02 22:09:22,"Hello, is this feature available on mobile?",Normal,Phone,General Support,7.91,24,No,No
+TKT-00749,2025-05-21 03:19:00,2025-05-23 08:06:28,"Hello, i cannot upload a file",Normal,Email,Technical Support,52.79,24,Yes,No
+TKT-00750,2025-06-01 04:56:00,2025-06-04 20:24:47,Please help: my refund has not arrived yet,Normal,Phone,Billing Support,87.48,24,Yes,No
+TKT-00751,2025-08-17 14:54:00,2025-08-17 21:24:13,I was billed after cancelling,High,Email,Billing Support,6.5,12,No,No
+TKT-00752,2025-02-19 16:37:00,2025-02-20 10:09:40,Please explain an unexpected charge on my invoice,High,Chat,Billing Support,17.54,12,Yes,No
+TKT-00753,2025-06-09 19:49:00,2025-06-11 17:41:52,I cannot upload a file,Normal,Email,Technical Support,45.88,24,Yes,Yes
+TKT-00754,2025-09-18 20:57:00,2025-09-19 19:47:02,My order has not arrived by the promised date,High,Email,General Support,22.83,12,Yes,Yes
+TKT-00755,2025-07-01 09:15:00,2025-07-03 16:39:30,"Hello, my refund has not arrived yet",Normal,Chat,Billing Support,55.41,24,Yes,No
+TKT-00756,2025-01-14 08:16:00,2025-01-14 20:02:01,My account is locked after several login attempts,Normal,Chat,Account Support,11.77,24,No,No
+TKT-00757,2025-04-18 01:01:00,2025-04-22 07:57:13,I was charged twice for my subscription,Low,Web form,Billing Support,102.94,48,Yes,No
+TKT-00758,2025-06-18 05:08:00,2025-06-19 15:04:17,Tracking says delivered but I did not receive it,High,Chat,General Support,33.94,12,Yes,No
+TKT-00759,2025-06-22 06:33:00,2025-06-25 16:30:24,I cannot reset my password,Low,Email,Account Support,81.96,48,Yes,No
+TKT-00760,2025-06-06 07:25:00,2025-06-06 20:20:49,I was charged twice for my subscription,Normal,Chat,Billing Support,12.93,24,No,Yes
+TKT-00761,2025-09-04 09:31:00,2025-09-05 15:09:50,I cannot upload a file,High,Phone,Technical Support,29.65,12,Yes,No
+TKT-00762,2025-07-09 10:09:00,2025-07-09 13:51:10,I was charged twice for my subscription,Normal,Chat,Billing Support,3.7,24,No,Yes
+TKT-00763,2025-06-25 17:06:00,2025-06-26 02:58:39,I was charged twice for my subscription,Normal,Email,Billing Support,9.88,24,No,No
+TKT-00764,2025-05-29 18:05:00,2025-05-29 23:15:38,"Hello, is this feature available on mobile?",High,Email,General Support,5.18,12,No,No
+TKT-00765,2025-06-08 01:48:00,2025-06-08 05:13:44,The verification code never arrives,Normal,Email,Account Support,3.43,24,No,Yes
+TKT-00766,2025-07-01 22:07:00,2025-07-03 12:03:16,I need to update the payment method,Normal,Chat,Billing Support,37.94,24,Yes,No
+TKT-00767,2025-07-10 06:33:00,2025-07-11 04:06:46,The verification code never arrives,Normal,Chat,Account Support,21.56,24,No,No
+TKT-00768,2025-04-29 01:53:00,2025-05-01 18:41:57,The mobile app crashes when I open it,Normal,Chat,Technical Support,64.82,24,Yes,No
+TKT-00769,2025-12-28 04:30:00,2025-12-29 03:17:21,Please explain an unexpected charge on my invoice,Normal,Phone,Billing Support,22.79,24,No,No
+TKT-00770,2025-10-19 19:50:00,2025-10-21 05:54:52,Please explain an unexpected charge on my invoice,Normal,Phone,Billing Support,34.08,24,Yes,No
+TKT-00771,2025-06-07 00:04:00,2025-06-07 09:40:32,"Hello, the verification code never arrives",High,Chat,Account Support,9.61,12,No,No
+TKT-00772,2025-01-20 03:03:00,2025-01-22 15:42:26,"Hi, i was charged twice for my subscription",Normal,Chat,Billing Support,60.66,24,Yes,No
+TKT-00773,2025-09-26 06:39:00,2025-09-26 18:07:42,The mobile app crashes when I open it,Normal,Chat,Technical Support,11.48,24,No,No
+TKT-00774,2025-07-26 05:36:00,2025-07-26 08:44:08,I was billed after cancelling,Normal,Email,Billing Support,3.14,24,No,No
+TKT-00775,2025-09-30 09:47:00,2025-09-30 19:13:21,Does this plan include team access?,High,Chat,General Support,9.44,12,No,No
+TKT-00776,2025-05-03 07:27:00,2025-05-03 11:35:24,The verification code never arrives,Low,Chat,Account Support,4.14,48,No,No
+TKT-00777,2025-04-23 12:10:00,2025-04-23 17:31:15,Please help: i want to stop the renewal,High,Email,Billing Support,5.35,12,No,No
+TKT-00778,2025-11-07 06:44:00,2025-11-07 13:57:00,Is this feature available on mobile?,Normal,Phone,General Support,7.22,24,No,No
+TKT-00779,2025-04-13 16:45:00,2025-04-14 06:23:10,Please help: i cannot reset my password,Normal,Email,Account Support,13.64,24,No,No
+TKT-00780,2025-05-11 22:52:00,2025-05-12 06:05:47,Can you update the delivery address?,Urgent,Chat,General Support,7.23,4,Yes,No
+TKT-00781,2025-02-10 01:45:00,2025-02-10 05:03:38,I want to stop the renewal,High,Phone,Billing Support,3.31,12,No,Yes
+TKT-00782,2025-11-23 02:19:00,2025-11-23 16:13:35,My refund has not arrived yet,Urgent,Chat,Billing Support,13.91,4,Yes,Yes
+TKT-00783,2025-04-27 22:04:00,2025-05-02 09:11:09,"Hello, i cannot upload a file",Low,Phone,Technical Support,107.12,48,Yes,No
+TKT-00784,2025-08-17 11:46:00,2025-08-19 03:39:35,The page keeps freezing during checkout,High,Web form,Technical Support,39.89,12,Yes,No
+TKT-00785,2025-11-28 18:59:00,2025-11-29 06:42:39,My order has not arrived by the promised date,High,Phone,General Support,11.73,12,No,No
+TKT-00786,2025-01-21 13:15:00,2025-01-22 21:04:00,"Hello, i cannot upload a file",Low,Email,Technical Support,31.82,48,No,Yes
+TKT-00787,2025-01-02 03:05:00,2025-01-03 18:31:03,Please help: my order has not arrived by the promised date,Normal,Email,General Support,39.43,24,Yes,No
+TKT-00788,2025-08-13 14:00:00,2025-08-14 02:54:47,Please cancel my subscription,Normal,Email,Billing Support,12.91,24,No,No
+TKT-00789,2025-04-29 17:10:00,2025-04-30 03:36:11,Please explain an unexpected charge on my invoice,Normal,Phone,Billing Support,10.44,24,No,No
+TKT-00790,2025-08-04 05:10:00,2025-08-04 17:53:55,Please help: i cannot upload a file,High,Chat,Technical Support,12.73,12,Yes,No
+TKT-00791,2025-10-29 16:17:00,2025-10-30 17:28:37,"Hello, i cannot upload a file",Normal,Chat,Technical Support,25.19,24,Yes,No
+TKT-00792,2025-09-07 12:16:00,2025-09-09 07:31:21,I was charged twice for my subscription,Normal,Email,Billing Support,43.26,24,Yes,No
+TKT-00793,2025-03-10 02:49:00,2025-03-10 16:05:19,Please explain an unexpected charge on my invoice,Urgent,Email,Billing Support,13.27,4,Yes,No
+TKT-00794,2025-03-29 03:37:00,2025-03-29 23:00:41,I need to update the payment method,Normal,Chat,Billing Support,19.39,24,No,Yes
+TKT-00795,2025-01-04 00:29:00,2025-01-05 23:18:49,I cannot upload a file,High,Web form,Technical Support,46.83,12,Yes,No
+TKT-00796,2025-01-20 23:42:00,2025-01-21 20:32:28,The package arrived damaged,Normal,Email,General Support,20.84,24,No,No
+TKT-00797,2025-01-06 07:19:00,2025-01-06 21:40:54,My refund has not arrived yet,Low,Web form,Billing Support,14.37,48,No,No
+TKT-00798,2025-01-27 08:22:00,2025-01-27 14:36:40,How can I change my notification settings?,High,Phone,General Support,6.24,12,No,No
+TKT-00799,2025-08-17 19:46:00,2025-08-18 12:57:48,I want to stop the renewal,Low,Web form,Billing Support,17.2,48,No,No
+TKT-00800,2025-06-16 12:30:00,2025-06-16 18:24:41,My refund has not arrived yet,Normal,Email,Billing Support,5.91,24,No,No
+TKT-00801,2025-05-12 00:13:00,2025-05-13 15:35:12,The page keeps freezing during checkout,High,Email,Technical Support,39.37,12,Yes,No
+TKT-00802,2025-06-25 19:53:00,2025-06-26 01:42:37,I was billed after cancelling,Normal,Web form,Billing Support,5.83,24,No,No
+TKT-00803,2025-04-12 04:31:00,2025-04-13 09:30:01,I need to update the payment method,Low,Email,Billing Support,28.98,48,No,No
+TKT-00804,2025-10-14 15:56:00,2025-10-21 22:21:57,I cannot upload a file,Low,Email,Technical Support,174.43,48,Yes,No
+TKT-00805,2025-06-28 22:46:00,2025-06-29 22:56:27,I need to update the payment method,Normal,Web form,Billing Support,24.17,24,Yes,No
+TKT-00806,2025-01-03 21:38:00,2025-01-04 11:16:39,My refund has not arrived yet,Low,Email,Billing Support,13.64,48,No,No
+TKT-00807,2025-06-21 20:46:00,2025-06-22 00:54:09,Please cancel my subscription,High,Email,Billing Support,4.14,12,No,No
+TKT-00808,2025-01-22 01:36:00,2025-01-23 14:44:35,I cannot upload a file,Normal,Chat,Technical Support,37.14,24,Yes,No
+TKT-00809,2025-07-10 09:41:00,2025-07-11 14:56:11,My refund has not arrived yet,Low,Email,Billing Support,29.25,48,No,No
+TKT-00810,2025-03-09 11:22:00,2025-03-10 16:21:14,I cannot reset my password,High,Email,Account Support,28.99,12,Yes,No
+TKT-00811,2025-06-04 13:31:00,2025-06-04 17:57:24,The verification code never arrives,Low,Email,Account Support,4.44,48,No,No
+TKT-00812,2025-03-24 18:14:00,2025-03-25 04:58:23,Tracking says delivered but I did not receive it,Urgent,Chat,General Support,10.74,4,Yes,No
+TKT-00813,2025-05-27 02:11:00,2025-05-28 23:34:11,The package arrived damaged,Normal,Chat,General Support,45.39,24,Yes,No
+TKT-00814,2025-03-27 05:20:00,2025-03-28 06:44:55,The package arrived damaged,Normal,Chat,General Support,25.42,24,Yes,Yes
+TKT-00815,2025-09-14 22:18:00,2025-09-17 06:56:54,The package arrived damaged,Normal,Web form,General Support,56.65,24,Yes,No
+TKT-00816,2025-10-29 07:44:00,2025-10-30 15:10:27,The mobile app crashes when I open it,Normal,Email,Technical Support,31.44,24,Yes,No
+TKT-00817,2025-01-05 02:56:00,2025-01-08 22:53:46,Please help: my order has not arrived by the promised date,High,Chat,General Support,91.96,12,Yes,No
+TKT-00818,2025-12-26 18:41:00,2025-12-27 04:12:48,I cannot access my account after changing email,Normal,Web form,Account Support,9.53,24,No,No
+TKT-00819,2025-09-25 21:36:00,2025-09-26 01:52:12,Does this plan include team access?,Normal,Email,General Support,4.27,24,No,No
+TKT-00820,2025-12-20 12:24:00,2025-12-22 18:39:38,My order has not arrived by the promised date,Normal,Email,General Support,54.26,24,Yes,No
+TKT-00821,2025-03-24 04:37:00,2025-03-24 13:11:14,Please explain an unexpected charge on my invoice,High,Email,Billing Support,8.57,12,No,No
+TKT-00822,2025-09-10 02:13:00,2025-09-10 08:22:26,How can I change my notification settings?,Normal,Email,General Support,6.16,24,No,No
+TKT-00823,2025-07-17 15:25:00,2025-07-17 20:29:30,Does this plan include team access?,High,Web form,General Support,5.08,12,No,No
+TKT-00824,2025-01-04 09:45:00,2025-01-05 00:27:04,Tracking says delivered but I did not receive it,High,Chat,General Support,14.7,12,Yes,No
+TKT-00825,2025-02-24 16:24:00,2025-02-25 22:08:28,my account is locked after several login attempts,Normal,Chat,Account Support,29.74,24,Yes,No
+TKT-00826,2025-01-06 20:08:00,2025-01-07 10:08:19,I cannot upload a file,High,Chat,Technical Support,14.01,12,Yes,No
+TKT-00827,2025-09-15 10:40:00,2025-09-16 13:56:39,The verification code never arrives,Low,Email,Account Support,27.28,48,No,No
+TKT-00828,2025-11-28 22:01:00,2025-11-29 05:50:29,"Hello, please cancel my subscription",High,Chat,Billing Support,7.82,12,No,No
+TKT-00829,2025-04-26 22:53:00,2025-04-27 04:55:13,Please explain an unexpected charge on my invoice,High,Email,Billing Support,6.04,12,No,No
+TKT-00830,2025-01-14 00:09:00,2025-01-14 16:41:56,The website shows an error when I submit the form,Normal,Email,Technical Support,16.55,24,No,No
+TKT-00831,2025-10-01 15:01:00,2025-10-02 01:51:24,Please help: my refund has not arrived yet,Normal,Chat,Billing Support,10.84,24,No,No
+TKT-00832,2025-08-10 03:51:00,2025-08-11 07:17:27,can you update the delivery address?,High,Email,General Support,27.44,12,Yes,No
+TKT-00833,2025-02-15 12:42:00,2025-02-15 17:40:07,i was billed after cancelling,Normal,Chat,Billing Support,4.97,24,No,No
+TKT-00834,2025-03-11 18:03:00,2025-03-19 07:56:58,Tracking says delivered but I did not receive it,Normal,Chat,General Support,181.9,24,Yes,No
+TKT-00835,2025-05-04 17:06:00,2025-05-05 02:45:26,Please explain an unexpected charge on my invoice,Normal,Chat,Billing Support,9.66,24,No,No
+TKT-00836,2025-03-07 15:47:00,2025-03-07 20:33:40,I need to update the payment method,High,Email,Billing Support,4.78,12,No,No
+TKT-00837,2025-03-27 01:54:00,2025-03-27 10:09:41,How can I change my notification settings?,High,Phone,General Support,8.26,12,No,No
+TKT-00838,2025-12-21 12:19:00,2025-12-21 18:28:32,My account is locked after several login attempts,High,Chat,Account Support,6.16,12,No,No
+TKT-00839,2025-09-27 12:15:00,2025-09-27 20:30:55,Does this plan include team access?,High,Email,General Support,8.27,12,No,No
+TKT-00840,2025-05-04 18:59:00,2025-05-04 22:35:57,Please explain an unexpected charge on my invoice,High,Web form,Billing Support,3.62,12,No,No
+TKT-00841,2025-12-17 00:23:00,2025-12-17 23:58:19,I need to update the payment method,Urgent,Email,Billing Support,23.59,4,Yes,No
+TKT-00842,2025-03-25 13:30:00,2025-03-26 14:59:59,Can you update the delivery address?,High,Chat,General Support,25.5,12,Yes,No
+TKT-00843,2025-05-06 21:48:00,2025-05-07 03:49:32,Where can I find the setup guide?,High,Chat,General Support,6.03,12,No,No
+TKT-00844,2025-08-09 01:25:00,2025-08-10 11:02:26,Tracking says delivered but I did not receive it,Normal,Web form,General Support,33.62,24,Yes,No
+TKT-00845,2025-09-26 17:39:00,2025-09-28 08:15:06,"Hi, the mobile app crashes when i open it",Low,Web form,Technical Support,38.6,48,No,No
+TKT-00846,2025-02-07 04:50:00,2025-02-08 12:46:16,Please help: i want to stop the renewal,Normal,Email,Billing Support,31.94,24,Yes,No
+TKT-00847,2025-06-01 23:11:00,2025-06-02 15:55:16,I was charged twice for my subscription,High,Email,Billing Support,16.74,12,Yes,Yes
+TKT-00848,2025-09-03 00:12:00,2025-09-03 01:39:25,Is this feature available on mobile?,High,Chat,General Support,1.46,12,No,No
+TKT-00849,2025-12-06 05:32:00,2025-12-09 02:44:53,The mobile app crashes when I open it,Low,Phone,Technical Support,69.21,48,Yes,No
+TKT-00850,2025-05-20 18:45:00,2025-05-21 04:08:51,My account is locked after several login attempts,High,Chat,Account Support,9.4,12,No,No
+TKT-00851,2025-12-18 22:37:00,2025-12-20 12:30:45,I cannot access my account after changing email,High,Chat,Account Support,37.9,12,Yes,No
+TKT-00852,2025-04-17 14:34:00,2025-04-19 00:26:00,I was charged twice for my subscription,Normal,Chat,Billing Support,33.87,24,Yes,No
+TKT-00853,2025-08-16 22:53:00,2025-08-18 13:30:03,I cannot upload a file,Low,Web form,Technical Support,38.62,48,No,No
+TKT-00854,2025-03-31 08:50:00,2025-03-31 16:30:44,My refund has not arrived yet,High,Email,Billing Support,7.68,12,No,Yes
+TKT-00855,2025-09-15 11:29:00,2025-09-15 21:25:58,I want to stop the renewal,Normal,Web form,Billing Support,9.95,24,No,No
+TKT-00856,2025-01-26 02:32:00,2025-01-27 16:34:11,The website shows an error when I submit the form,Normal,Chat,Technical Support,38.04,24,Yes,No
+TKT-00857,2025-08-01 11:27:00,2025-08-02 12:41:50,I cannot access my account after changing email,Normal,Email,Account Support,25.25,24,Yes,No
+TKT-00858,2025-01-21 07:34:00,2025-01-24 21:43:44,The package arrived damaged,Normal,Phone,General Support,86.16,24,Yes,No
+TKT-00859,2025-05-29 08:52:00,2025-05-29 13:38:56,does this plan include team access?,Normal,Web form,General Support,4.78,24,No,No
+TKT-00860,2025-12-23 16:58:00,2025-12-29 06:28:37,Can you update the delivery address?,Normal,Chat,General Support,133.51,24,Yes,No
+TKT-00861,2025-04-07 15:53:00,2025-04-09 21:58:50,The mobile app crashes when I open it,Normal,Chat,Technical Support,54.1,24,Yes,No
+TKT-00862,2025-05-31 15:01:00,2025-05-31 21:10:00,Where can I find the setup guide?,Normal,Web form,General Support,6.15,24,No,No
+TKT-00863,2025-07-31 14:42:00,2025-08-01 06:57:21,I cannot reset my password,Normal,Email,Account Support,16.26,24,No,No
+TKT-00864,2025-03-15 18:33:00,2025-03-15 23:29:48,Where can I find the setup guide?,High,Email,General Support,4.95,12,No,Yes
+TKT-00865,2025-11-06 11:54:00,2025-11-11 10:31:25,"Hello, the website shows an error when i submit the form",Normal,Email,Technical Support,118.62,24,Yes,No
+TKT-00866,2025-09-16 00:55:00,2025-09-16 06:47:35,I was billed after cancelling,High,Chat,Billing Support,5.88,12,No,No
+TKT-00867,2025-11-22 20:20:00,2025-11-23 02:52:27,I need to update the payment method,Normal,Email,Billing Support,6.54,24,No,No
+TKT-00868,2025-05-10 18:58:00,2025-05-13 20:09:13,The package arrived damaged,Normal,Web form,General Support,73.19,24,Yes,No
+TKT-00869,2025-06-13 18:45:00,2025-06-14 05:48:57,My refund has not arrived yet,Normal,Email,Billing Support,11.07,24,No,Yes
+TKT-00870,2025-07-12 05:37:00,2025-07-13 13:03:52,"Hello, my account is locked after several login attempts",Low,Email,Account Support,31.45,48,No,No
+TKT-00871,2025-03-09 18:21:00,2025-03-11 02:45:00,The website shows an error when I submit the form,High,Email,Technical Support,32.4,12,Yes,Yes
+TKT-00872,2025-05-19 00:49:00,2025-05-19 08:49:58,The verification code never arrives,High,Web form,Account Support,8.02,12,No,No
+TKT-00873,2025-06-11 14:21:00,2025-06-14 08:35:44,I cannot upload a file,Normal,Phone,Technical Support,66.25,24,Yes,No
+TKT-00874,2025-04-05 12:38:00,2025-04-05 22:55:39,Please explain an unexpected charge on my invoice,Urgent,Chat,Billing Support,10.29,4,Yes,No
+TKT-00875,2025-09-22 16:28:00,2025-09-25 06:22:58,Can you update the delivery address?,Low,Email,General Support,61.92,48,Yes,No
+TKT-00876,2025-10-27 10:36:00,2025-10-28 16:37:48,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,30.03,24,Yes,Yes
+TKT-00877,2025-12-10 05:15:00,2025-12-11 00:14:52,Tracking says delivered but I did not receive it,High,Web form,General Support,19.0,12,Yes,No
+TKT-00878,2025-10-04 14:00:00,2025-10-05 17:18:06,My order has not arrived by the promised date,Normal,Email,General Support,27.3,24,Yes,No
+TKT-00879,2025-01-04 16:43:00,2025-01-05 00:49:23,My account is locked after several login attempts,Normal,Email,Account Support,8.11,24,No,No
+TKT-00880,2025-12-06 10:49:00,2025-12-06 21:30:11,I was charged twice for my subscription,Low,Email,Billing Support,10.69,48,No,No
+TKT-00881,2025-05-28 17:08:00,2025-05-30 01:20:26,i cannot upload a file,Normal,Chat,Technical Support,32.21,24,Yes,No
+TKT-00882,2025-01-11 21:31:00,2025-01-12 16:30:43,Tracking says delivered but I did not receive it,Low,Chat,General Support,19.0,48,No,No
+TKT-00883,2025-11-28 11:31:00,2025-11-29 09:20:51,The page keeps freezing during checkout,Normal,Web form,Technical Support,21.83,24,No,Yes
+TKT-00884,2025-11-10 22:48:00,2025-11-11 07:25:44,"Hi, i need to update the payment method",Normal,Email,Billing Support,8.63,24,No,No
+TKT-00885,2025-01-18 01:33:00,2025-01-20 02:04:50,Can you update the delivery address?,Normal,Phone,General Support,48.53,24,Yes,No
+TKT-00886,2025-10-29 13:49:00,2025-10-29 16:30:22,Where can I find the setup guide?,High,Phone,General Support,2.69,12,No,Yes
+TKT-00887,2025-07-10 23:26:00,2025-07-11 13:28:00,"Hi, the mobile app crashes when i open it",Urgent,Email,Technical Support,14.03,4,Yes,Yes
+TKT-00888,2025-04-20 23:09:00,2025-04-22 12:21:24,Can you update the delivery address?,Normal,Email,General Support,37.21,24,Yes,No
+TKT-00889,2025-08-07 14:22:00,2025-08-10 13:16:40,tracking says delivered but i did not receive it,Normal,Web form,General Support,70.91,24,Yes,No
+TKT-00890,2025-10-26 11:16:00,2025-10-26 19:46:36,I need to update the payment method,Low,Email,Billing Support,8.51,48,No,No
+TKT-00891,2025-07-29 05:35:00,2025-07-30 04:38:45,I was billed after cancelling,Normal,Email,Billing Support,23.06,24,No,Yes
+TKT-00892,2025-11-27 03:20:00,2025-11-27 10:46:09,"Hi, where can i find the setup guide?",Normal,Email,General Support,7.44,24,No,No
+TKT-00893,2025-11-22 12:00:00,2025-11-23 06:32:59,How can I change my notification settings?,High,Chat,General Support,18.55,12,Yes,Yes
+TKT-00894,2025-07-20 09:29:00,2025-07-21 02:54:38,The website shows an error when I submit the form,Low,Email,Technical Support,17.43,48,No,No
+TKT-00895,2025-05-15 02:50:00,2025-05-15 12:25:34,My refund has not arrived yet,Normal,Email,Billing Support,9.59,24,No,No
+TKT-00896,2025-05-27 12:55:00,2025-05-30 04:45:17,I was charged twice for my subscription,Normal,Chat,Billing Support,63.84,24,Yes,Yes
+TKT-00897,2025-03-21 11:40:00,2025-03-21 19:14:13,I cannot upload a file,High,Chat,Technical Support,7.57,12,No,Yes
+TKT-00898,2025-03-11 15:04:00,2025-03-12 01:14:24,"Hi, i need to update the payment method",Low,Chat,Billing Support,10.17,48,No,No
+TKT-00899,2025-06-24 02:06:00,2025-06-24 15:54:03,The verification code never arrives,Normal,Chat,Account Support,13.8,24,No,No
+TKT-00900,2025-09-16 11:51:00,2025-09-17 08:21:51,My account is locked after several login attempts,Normal,Email,Account Support,20.51,24,No,No
+TKT-00901,2025-01-10 03:59:00,2025-01-12 01:02:25,my order has not arrived by the promised date,Low,Email,General Support,45.06,48,No,No
+TKT-00902,2025-07-29 10:26:00,2025-07-29 21:41:10,The package arrived damaged,High,Email,General Support,11.25,12,No,No
+TKT-00903,2025-06-29 05:51:00,2025-06-29 13:49:30,My account is locked after several login attempts,Normal,Email,Account Support,7.98,24,No,No
+TKT-00904,2025-10-15 05:46:00,2025-10-15 16:20:12,Please cancel my subscription,Normal,Web form,Billing Support,10.57,24,No,No
+TKT-00905,2025-05-06 21:52:00,2025-05-07 18:37:43,The website shows an error when I submit the form,High,Web form,Technical Support,20.76,12,Yes,No
+TKT-00906,2025-03-22 14:40:00,2025-03-23 02:09:35,where can i find the setup guide?,Normal,Chat,General Support,11.49,24,No,No
+TKT-00907,2025-04-14 13:03:00,2025-04-14 20:32:07,Please explain an unexpected charge on my invoice,High,Phone,Billing Support,7.49,12,No,No
+TKT-00908,2025-07-04 03:54:00,2025-07-04 11:23:55,Please help: i want to stop the renewal,Normal,Email,Billing Support,7.5,24,No,No
+TKT-00909,2025-10-17 11:51:00,2025-10-19 12:39:57,I cannot upload a file,Normal,Email,Technical Support,48.82,24,Yes,No
+TKT-00910,2025-09-02 23:20:00,2025-09-03 13:52:24,"Hello, the package arrived damaged",Normal,Chat,General Support,14.54,24,No,No
+TKT-00911,2025-04-12 16:18:00,2025-04-13 02:32:47,I cannot reset my password,High,Chat,Account Support,10.25,12,No,Yes
+TKT-00912,2025-05-10 08:48:00,2025-05-11 04:18:43,My order has not arrived by the promised date,Normal,Email,General Support,19.51,24,No,No
+TKT-00913,2025-01-27 14:30:00,2025-01-28 19:41:21,I cannot upload a file,High,Chat,Technical Support,29.19,12,Yes,No
+TKT-00914,2025-10-04 18:30:00,2025-10-09 20:59:26,Tracking says delivered but I did not receive it,Low,Email,General Support,122.49,48,Yes,No
+TKT-00915,2025-07-07 11:39:00,2025-07-07 15:40:53,I cannot reset my password,Normal,Chat,Account Support,4.03,24,No,No
+TKT-00916,2025-12-14 06:39:00,2025-12-15 17:16:04,I need to update the payment method,Normal,Email,Billing Support,34.62,24,Yes,No
+TKT-00917,2025-01-03 10:05:00,2025-01-03 15:21:13,How do I close my account?,High,Chat,Billing Support,5.27,12,No,No
+TKT-00918,2025-05-24 02:08:00,2025-05-24 06:19:57,I was charged twice for my subscription,Low,Chat,Billing Support,4.2,48,No,No
+TKT-00919,2025-08-26 18:17:00,2025-08-27 20:33:53,"Hi, i was charged twice for my subscription",Normal,Phone,Billing Support,26.28,24,Yes,Yes
+TKT-00920,2025-04-07 12:14:00,2025-04-08 12:15:02,Please explain an unexpected charge on my invoice,Normal,Phone,Billing Support,24.02,24,Yes,No
+TKT-00921,2025-07-26 18:54:00,2025-07-27 06:57:50,My account is locked after several login attempts,Normal,Email,Account Support,12.06,24,No,No
+TKT-00922,2025-07-27 18:50:00,2025-07-28 14:23:38,My order has not arrived by the promised date,Normal,Email,General Support,19.56,24,No,No
+TKT-00923,2025-10-22 23:16:00,2025-10-24 01:43:06,I was charged twice for my subscription,High,Email,Billing Support,26.45,12,Yes,No
+TKT-00924,2025-06-05 07:05:00,2025-06-06 18:22:22,Please help: please explain an unexpected charge on my invoice,Low,Chat,Billing Support,35.29,48,No,No
+TKT-00925,2025-07-29 22:13:00,2025-07-30 14:27:32,Tracking says delivered but I did not receive it,Normal,Web form,General Support,16.24,24,No,No
+TKT-00926,2025-01-31 22:57:00,2025-02-01 10:42:29,The mobile app crashes when I open it,Normal,Email,Technical Support,11.76,24,No,No
+TKT-00927,2025-05-23 01:48:00,2025-05-27 09:20:07,the page keeps freezing during checkout,Urgent,Chat,Technical Support,103.54,4,Yes,No
+TKT-00928,2025-01-07 11:55:00,2025-01-08 01:11:44,My account is locked after several login attempts,Normal,Chat,Account Support,13.28,24,No,Yes
+TKT-00929,2025-01-17 06:44:00,2025-01-17 13:42:26,"Hello, is this feature available on mobile?",High,Chat,General Support,6.97,12,No,No
+TKT-00930,2025-08-13 03:36:00,2025-08-14 11:11:54,I was charged twice for my subscription,High,Web form,Billing Support,31.6,12,Yes,No
+TKT-00931,2025-12-22 15:05:00,2025-12-23 19:49:59,I was charged twice for my subscription,High,Web form,Billing Support,28.75,12,Yes,No
+TKT-00932,2025-05-11 07:41:00,2025-05-11 20:23:04,My refund has not arrived yet,Normal,Email,Billing Support,12.7,24,No,No
+TKT-00933,2025-02-01 18:06:00,2025-02-05 17:53:49,The website shows an error when I submit the form,Normal,Chat,Technical Support,95.8,24,Yes,No
+TKT-00934,2025-02-04 16:47:00,2025-02-05 10:39:46,The page keeps freezing during checkout,High,Email,Technical Support,17.88,12,Yes,No
+TKT-00935,2025-04-11 09:35:00,2025-04-11 19:23:12,How can I change my notification settings?,Urgent,Chat,General Support,9.8,4,Yes,No
+TKT-00936,2025-12-24 20:43:00,2025-12-26 10:22:15,Tracking says delivered but I did not receive it,Normal,Chat,General Support,37.65,24,Yes,Yes
+TKT-00937,2025-02-26 10:00:00,2025-03-01 03:33:16,I cannot upload a file,Low,Email,Technical Support,65.55,48,Yes,No
+TKT-00938,2025-10-18 15:03:00,2025-10-19 06:19:12,I was billed after cancelling,Low,Email,Billing Support,15.27,48,No,No
+TKT-00939,2025-09-02 15:11:00,2025-09-13 09:16:12,The page keeps freezing during checkout,Normal,Phone,Technical Support,258.09,24,Yes,No
+TKT-00940,2025-09-17 11:37:00,2025-09-20 01:09:06,"Hello, tracking says delivered but i did not receive it",Normal,Chat,General Support,61.54,24,Yes,No
+TKT-00941,2025-07-01 12:26:00,2025-07-02 05:42:44,I cannot access my account after changing email,High,Email,Account Support,17.28,12,Yes,Yes
+TKT-00942,2025-10-04 18:45:00,2025-10-05 22:34:45,Please explain an unexpected charge on my invoice,Normal,Phone,Billing Support,27.83,24,Yes,No
+TKT-00943,2025-05-19 21:21:00,2025-05-20 16:43:24,Please cancel my subscription,Normal,Web form,Billing Support,19.37,24,No,No
+TKT-00944,2025-08-08 03:23:00,2025-08-11 05:58:58,Tracking says delivered but I did not receive it,Low,Phone,General Support,74.6,48,Yes,No
+TKT-00945,2025-12-12 17:02:00,2025-12-12 21:33:43,My refund has not arrived yet,High,Phone,Billing Support,4.53,12,No,No
+TKT-00946,2025-10-03 22:35:00,2025-10-04 06:30:35,I need to update the payment method,High,Chat,Billing Support,7.93,12,No,Yes
+TKT-00947,2025-07-24 10:46:00,2025-07-27 17:05:31,"Hello, i cannot upload a file",High,Email,Technical Support,78.33,12,Yes,No
+TKT-00948,2025-02-17 12:34:00,2025-02-17 20:43:47,Does this plan include team access?,Normal,Chat,General Support,8.16,24,No,No
+TKT-00949,2025-03-06 19:37:00,2025-03-07 06:08:09,The mobile app crashes when I open it,High,Email,Technical Support,10.52,12,No,No
+TKT-00950,2025-10-03 02:29:00,2025-10-03 15:08:14,I cannot access my account after changing email,Normal,Web form,Account Support,12.65,24,No,No
+TKT-00951,2025-08-13 11:53:00,2025-08-14 08:08:37,My refund has not arrived yet,High,Email,Billing Support,20.26,12,Yes,No
+TKT-00952,2025-02-15 00:00:00,2025-02-16 14:09:10,The mobile app crashes when I open it,Normal,Chat,Technical Support,38.15,24,Yes,No
+TKT-00953,2025-11-11 07:13:00,2025-11-11 09:11:50,I cannot reset my password,Normal,Web form,Account Support,1.98,24,No,No
+TKT-00954,2025-05-07 17:47:00,2025-05-11 18:09:00,Can you update the delivery address?,High,Email,General Support,96.37,12,Yes,Yes
+TKT-00955,2025-03-22 05:08:00,2025-03-24 06:19:29,I cannot access my account after changing email,Low,Web form,Account Support,49.19,48,Yes,No
+TKT-00956,2025-09-07 17:30:00,2025-09-09 12:33:47,I cannot upload a file,Normal,Email,Technical Support,43.06,24,Yes,No
+TKT-00957,2025-12-07 08:54:00,2025-12-07 22:27:50,The mobile app crashes when I open it,Normal,Email,Technical Support,13.56,24,No,No
+TKT-00958,2025-09-01 22:07:00,2025-09-02 03:56:49,I cannot access my account after changing email,Normal,Phone,Account Support,5.83,24,No,No
+TKT-00959,2025-10-28 23:51:00,2025-10-30 01:08:15,Please explain an unexpected charge on my invoice,Normal,Phone,Billing Support,25.29,24,Yes,No
+TKT-00960,2025-04-23 15:14:00,2025-04-26 19:23:51,"Hi, i cannot upload a file",Low,Email,Technical Support,76.16,48,Yes,No
+TKT-00961,2025-11-17 11:43:00,2025-11-17 17:08:00,"Hi, i need to update the payment method",High,Phone,Billing Support,5.42,12,No,No
+TKT-00962,2025-05-15 09:41:00,2025-05-16 04:12:29,Tracking says delivered but I did not receive it,Normal,Chat,General Support,18.52,24,No,No
+TKT-00963,2025-01-13 20:07:00,2025-01-16 04:55:41,I was charged twice for my subscription,Low,Chat,Billing Support,56.81,48,Yes,No
+TKT-00964,2025-11-14 19:49:00,2025-11-14 22:12:30,Please help: how do i close my account?,High,Phone,Billing Support,2.39,12,No,No
+TKT-00965,2025-04-23 12:16:00,2025-04-24 03:04:04,i cannot reset my password,Normal,Chat,Account Support,14.8,24,No,No
+TKT-00966,2025-05-06 20:57:00,2025-05-07 08:05:08,My order has not arrived by the promised date,High,Chat,General Support,11.14,12,No,No
+TKT-00967,2025-04-21 00:20:00,2025-04-23 21:31:45,"Hi, the package arrived damaged",Normal,Chat,General Support,69.2,24,Yes,No
+TKT-00968,2025-05-29 14:12:00,2025-05-31 20:22:59,Tracking says delivered but I did not receive it,High,Email,General Support,54.18,12,Yes,No
+TKT-00969,2025-04-20 13:44:00,2025-04-20 21:28:55,I was charged twice for my subscription,Normal,Email,Billing Support,7.75,24,No,No
+TKT-00970,2025-09-11 16:06:00,2025-09-11 20:56:01,Does this plan include team access?,Normal,Chat,General Support,4.83,24,No,No
+TKT-00971,2025-04-04 03:18:00,2025-04-04 05:40:13,How can I change my notification settings?,High,Web form,General Support,2.37,12,No,No
+TKT-00972,2025-07-01 00:51:00,2025-07-01 11:31:02,How can I change my notification settings?,Urgent,Email,General Support,10.67,4,Yes,No
+TKT-00973,2025-06-10 07:51:00,2025-06-11 03:41:06,My order has not arrived by the promised date,Normal,Phone,General Support,19.84,24,No,No
+TKT-00974,2025-05-01 15:13:00,2025-05-02 18:23:35,I cannot access my account after changing email,Normal,Phone,Account Support,27.18,24,Yes,No
+TKT-00975,2025-08-01 07:57:00,2025-08-02 22:15:09,My account is locked after several login attempts,Normal,Phone,Account Support,38.3,24,Yes,No
+TKT-00976,2025-07-23 17:10:00,2025-07-23 23:47:44,I want to stop the renewal,Low,Chat,Billing Support,6.63,48,No,No
+TKT-00977,2025-07-21 17:04:00,2025-07-22 11:37:39,Can you update the delivery address?,Low,Chat,General Support,18.56,48,No,Yes
+TKT-00978,2025-12-10 05:52:00,2025-12-10 22:42:11,I cannot reset my password,Low,Chat,Account Support,16.84,48,No,No
+TKT-00979,2025-11-29 13:56:00,2025-11-29 16:30:49,My refund has not arrived yet,High,Email,Billing Support,2.58,12,No,No
+TKT-00980,2025-12-09 02:00:00,2025-12-09 16:31:25,The page keeps freezing during checkout,Low,Chat,Technical Support,14.52,48,No,No
+TKT-00981,2025-03-01 04:13:00,2025-03-03 22:53:29,Please explain an unexpected charge on my invoice,Normal,Email,Billing Support,66.67,24,Yes,No
+TKT-00982,2025-07-25 05:21:00,2025-07-26 16:51:14,My order has not arrived by the promised date,Low,Chat,General Support,35.5,48,No,No
+TKT-00983,2025-11-03 10:14:00,2025-11-06 01:14:39,I was charged twice for my subscription,Normal,Email,Billing Support,63.01,24,Yes,No
+TKT-00984,2025-07-14 09:57:00,2025-07-16 10:17:07,I cannot upload a file,Low,Email,Technical Support,48.34,48,Yes,No
+TKT-00985,2025-09-19 00:20:00,2025-09-19 09:10:10,Where can I find the setup guide?,High,Chat,General Support,8.84,12,No,No
+TKT-00986,2025-04-01 01:14:00,2025-04-02 02:27:08,I need to update the payment method,Normal,Phone,Billing Support,25.22,24,Yes,No
+TKT-00987,2025-02-12 21:05:00,2025-02-13 14:06:15,Please help: the package arrived damaged,High,Chat,General Support,17.02,12,Yes,No
+TKT-00988,2025-01-25 03:29:00,2025-01-26 14:08:57,My account is locked after several login attempts,Normal,Email,Account Support,34.67,24,Yes,Yes
+TKT-00989,2025-07-25 23:02:00,2025-07-26 04:19:30,Is this feature available on mobile?,Normal,Email,General Support,5.29,24,No,No
+TKT-00990,2025-01-05 19:42:00,2025-01-07 09:30:13,"Hi, the page keeps freezing during checkout",High,Chat,Technical Support,37.8,12,Yes,No
+TKT-00991,2025-11-20 18:18:00,2025-11-21 22:49:48,The package arrived damaged,Urgent,Chat,General Support,28.53,4,Yes,No
+TKT-00992,2025-05-09 13:05:00,2025-05-10 08:15:21,I need to update the payment method,Low,Email,Billing Support,19.17,48,No,Yes
+TKT-00993,2025-07-19 02:28:00,2025-07-20 02:08:34,How can I change my notification settings?,Low,Email,General Support,23.68,48,No,No
+TKT-00994,2025-04-13 12:11:00,2025-04-13 17:31:51,Is this feature available on mobile?,High,Email,General Support,5.35,12,No,No
+TKT-00995,2025-12-09 11:45:00,2025-12-10 04:43:47,Please help: i cannot reset my password,Low,Chat,Account Support,16.98,48,No,No
+TKT-00996,2025-02-21 09:35:00,2025-02-21 12:33:26,My refund has not arrived yet,Normal,Chat,Billing Support,2.97,24,No,No
+TKT-00997,2025-11-02 14:26:00,2025-11-03 03:22:09,Please help: i want to stop the renewal,Normal,Web form,Billing Support,12.94,24,No,Yes
+TKT-00998,2025-03-19 01:28:00,2025-03-19 23:11:42,Please help: the page keeps freezing during checkout,High,Email,Technical Support,21.73,12,Yes,Yes
+TKT-00999,2025-11-05 06:10:00,2025-11-05 15:57:34,"Hi, i cannot access my account after changing email",Normal,Chat,Account Support,9.79,24,No,No
+TKT-01000,2025-05-18 20:07:00,2025-05-19 04:03:06,My order has not arrived by the promised date,Normal,Phone,General Support,7.94,24,No,No
